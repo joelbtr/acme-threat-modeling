@@ -1,0 +1,18 @@
+[
+  {"id": "SG1", "name": "Confidentiality of customer PII and payment tokens", "hosts": ["H20", "H17", "H01"],
+   "why": "GDPR Art. 32 and card-scheme obligations; breach notification and fines; maps to attacker goal G1"},
+  {"id": "SG2", "name": "Integrity and availability of the identity infrastructure (domain controller, AD)", "hosts": ["H13", "H14", "H11"],
+   "why": "whoever controls the domain controller controls every Windows asset and most trust relations; maps to G2"},
+  {"id": "SG3", "name": "Confidentiality of finance and HR data", "hosts": ["H21", "H22", "H10", "H08"],
+   "why": "payroll and ledger are regulated and commercially sensitive; maps to G3"},
+  {"id": "SG4", "name": "Integrity of the software supply chain (source, CI, deploy keys)", "hosts": ["H16", "H25", "H23", "H24"],
+   "why": "tampering with GitLab/CI propagates malicious code to the production app server through T4/T5"},
+  {"id": "SG5", "name": "Availability of the public revenue channel (shop, mail, DNS, VPN)", "hosts": ["H01", "H02", "H03", "H04", "H06"],
+   "why": "the web shop is the revenue stream; VPN carries the remote workforce"},
+  {"id": "SG6", "name": "Integrity of the administrative channel (jump host, keys, admin workstation)", "hosts": ["H26", "H11", "H27"],
+   "why": "the jump host holds SSH keys to the application, backup and database tiers"},
+  {"id": "SG7", "name": "Accountability: events are logged centrally and cannot be erased", "hosts": ["H19", "H27"],
+   "why": "detect-and-respond and legal evidence require trustworthy logs"},
+  {"id": "SG8", "name": "Integrity of zone boundaries (least-privilege flows, no undocumented paths)", "hosts": [],
+   "why": "all other goals rest on the firewall policy actually separating the zones"}
+]

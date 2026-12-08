@@ -1,0 +1,617 @@
+[
+ {
+  "id": "V0",
+  "label": "Baseline model (assumptions A1-A4)",
+  "edges": 344,
+  "simple_paths": 115273,
+  "baseline_goal_risk": {
+   "G1": 3.7529,
+   "G2": 10.0,
+   "G3": 4.8599
+  },
+  "reference_set_M07_M09_M17_residual": {
+   "G1": 0.0,
+   "G2": 0.0,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0_residual": {
+   "G1": 0.0,
+   "G2": 0.0,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07",
+   "M12",
+   "M15",
+   "M16",
+   "M17"
+  ],
+  "cheapest_zero_goal_risk": {
+   "cost": 18500,
+   "mitigations": [
+    "M07",
+    "M09",
+    "M17"
+   ]
+  },
+  "budgets": {
+   "30": {
+    "budget": 74010,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M06",
+      "M07",
+      "M09",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 59700,
+     "total_risk": 0.0,
+     "exposure": 20
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 69700,
+     "total_risk": 0.0,
+     "exposure": 16
+    }
+   },
+   "60": {
+    "budget": 148020,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M09",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 84700,
+     "total_risk": 0.0,
+     "exposure": 16
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 69700,
+     "total_risk": 0.0,
+     "exposure": 16
+    }
+   }
+  },
+  "seconds": 13.9
+ },
+ {
+  "id": "V1",
+  "label": "Strict segmentation inside zones (A2 reversed: intra-zone traffic denied unless a rule allows it)",
+  "edges": 187,
+  "simple_paths": 498,
+  "baseline_goal_risk": {
+   "G1": 3.7529,
+   "G2": 10.0,
+   "G3": 4.8599
+  },
+  "reference_set_M07_M09_M17_residual": {
+   "G1": 0.0,
+   "G2": 0.0,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0_residual": {
+   "G1": 0.0,
+   "G2": 0.0,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07",
+   "M12",
+   "M15",
+   "M16",
+   "M17"
+  ],
+  "cheapest_zero_goal_risk": {
+   "cost": 12500,
+   "mitigations": [
+    "M01",
+    "M06",
+    "M07",
+    "M17"
+   ]
+  },
+  "budgets": {
+   "30": {
+    "budget": 74010,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M06",
+      "M07",
+      "M11",
+      "M15",
+      "M17"
+     ],
+     "cost": 64500,
+     "total_risk": 0.0,
+     "exposure": 12
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M07",
+      "M11",
+      "M15",
+      "M17"
+     ],
+     "cost": 59500,
+     "total_risk": 0.0,
+     "exposure": 12
+    }
+   },
+   "60": {
+    "budget": 148020,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M06",
+      "M07",
+      "M11",
+      "M15",
+      "M17"
+     ],
+     "cost": 64500,
+     "total_risk": 0.0,
+     "exposure": 12
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M07",
+      "M11",
+      "M15",
+      "M17"
+     ],
+     "cost": 59500,
+     "total_risk": 0.0,
+     "exposure": 12
+    }
+   }
+  },
+  "seconds": 1.5
+ },
+ {
+  "id": "V2",
+  "label": "No application relay through the reverse proxy (A4 removed)",
+  "edges": 343,
+  "simple_paths": 114658,
+  "baseline_goal_risk": {
+   "G1": 3.7529,
+   "G2": 10.0,
+   "G3": 4.8599
+  },
+  "reference_set_M07_M09_M17_residual": {
+   "G1": 0.0,
+   "G2": 0.0,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0_residual": {
+   "G1": 0.0,
+   "G2": 0.0,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07",
+   "M12",
+   "M15",
+   "M16",
+   "M17"
+  ],
+  "cheapest_zero_goal_risk": {
+   "cost": 18500,
+   "mitigations": [
+    "M07",
+    "M09",
+    "M17"
+   ]
+  },
+  "budgets": {
+   "30": {
+    "budget": 74010,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M06",
+      "M07",
+      "M09",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 59700,
+     "total_risk": 0.0,
+     "exposure": 20
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 69700,
+     "total_risk": 0.0,
+     "exposure": 16
+    }
+   },
+   "60": {
+    "budget": 148020,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M09",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 84700,
+     "total_risk": 0.0,
+     "exposure": 16
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 69700,
+     "total_risk": 0.0,
+     "exposure": 16
+    }
+   }
+  },
+  "seconds": 15.6
+ },
+ {
+  "id": "V3",
+  "label": "Dormant trust T8 activated (firewall rule H13 to H26:22 added)",
+  "edges": 347,
+  "simple_paths": 132623,
+  "baseline_goal_risk": {
+   "G1": 3.7529,
+   "G2": 10.0,
+   "G3": 7.2899
+  },
+  "reference_set_M07_M09_M17_residual": {
+   "G1": 0.0,
+   "G2": 0.0,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0_residual": {
+   "G1": 0.0,
+   "G2": 0.0,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07",
+   "M12",
+   "M15",
+   "M16",
+   "M17"
+  ],
+  "cheapest_zero_goal_risk": {
+   "cost": 18500,
+   "mitigations": [
+    "M07",
+    "M09",
+    "M17"
+   ]
+  },
+  "budgets": {
+   "30": {
+    "budget": 74010,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M06",
+      "M07",
+      "M09",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 59700,
+     "total_risk": 0.0,
+     "exposure": 20
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 69700,
+     "total_risk": 0.0,
+     "exposure": 16
+    }
+   },
+   "60": {
+    "budget": 148020,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M09",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 84700,
+     "total_risk": 0.0,
+     "exposure": 16
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 69700,
+     "total_risk": 0.0,
+     "exposure": 16
+    }
+   }
+  },
+  "seconds": 18.7
+ },
+ {
+  "id": "V4",
+  "label": "Additional attacker S3: phished domain administrator on H11 (user)",
+  "edges": 344,
+  "simple_paths": 233434,
+  "baseline_goal_risk": {
+   "G1": 3.7529,
+   "G2": 10.0,
+   "G3": 4.8599
+  },
+  "reference_set_M07_M09_M17_residual": {
+   "G1": 0.0,
+   "G2": 6.561,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0_residual": {
+   "G1": 0.0,
+   "G2": 0.0,
+   "G3": 0.0
+  },
+  "exact_plan_of_V0": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07",
+   "M12",
+   "M15",
+   "M16",
+   "M17"
+  ],
+  "cheapest_zero_goal_risk": {
+   "cost": 22500,
+   "mitigations": [
+    "M01",
+    "M06",
+    "M07",
+    "M12",
+    "M17"
+   ]
+  },
+  "budgets": {
+   "30": {
+    "budget": 74010,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 67700,
+     "total_risk": 0.0,
+     "exposure": 20
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M12",
+      "M16",
+      "M17"
+     ],
+     "cost": 73700,
+     "total_risk": 0.0,
+     "exposure": 18
+    }
+   },
+   "60": {
+    "budget": 148020,
+    "greedy": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 92700,
+     "total_risk": 0.0,
+     "exposure": 16
+    },
+    "exact": {
+     "mitigations": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M12",
+      "M15",
+      "M16",
+      "M17"
+     ],
+     "cost": 77700,
+     "total_risk": 0.0,
+     "exposure": 16
+    }
+   }
+  },
+  "seconds": 33.2
+ }
+]

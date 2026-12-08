@@ -1,0 +1,3751 @@
+{
+ "cves": {
+  "CVE-2011-2523": {
+   "cve": "CVE-2011-2523",
+   "title": "",
+   "description": "vsftpd 2.3.4 downloaded between 20110630 and 20110703 contains a backdoor which opens a shell on port 6200/tcp.",
+   "published": "2019-11-27T20:36:53.000Z",
+   "updated": "2024-08-06T23:00:34.246Z",
+   "cwes": [],
+   "cvss_candidates": [],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "imputed-from-description",
+    "cvss_score": null,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": [
+     "no CVSS v3 in the CVE record: vector imputed from the description (flagged)"
+    ]
+   },
+   "kev": null,
+   "instances": [
+    {
+     "host": "H05",
+     "zone": "dmz",
+     "service": "ftp",
+     "port": 21,
+     "public": true
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "strict": [],
+   "alt_rule": "rce_public",
+   "alt": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application",
+     "tactics": [
+      "initial-access"
+     ],
+     "stride": [
+      "E",
+      "T"
+     ],
+     "stride_rule": "technique override for T1190"
+    },
+    {
+     "id": "T1195.002",
+     "name": "Compromise Software Supply Chain",
+     "tactics": [
+      "initial-access"
+     ],
+     "stride": [
+      "T"
+     ],
+     "stride_rule": "technique override inherited from T1195"
+    }
+   ]
+  },
+  "CVE-2012-2122": {
+   "cve": "CVE-2012-2122",
+   "title": "",
+   "description": "sql/password.c in Oracle MySQL 5.1.x before 5.1.63, 5.5.x before 5.5.24, and 5.6.x before 5.6.6, and MariaDB 5.1.x before 5.1.62, 5.2.x before 5.2.12, 5.3.x before 5.3.6, and 5.5.x before 5.5.23, when running in certain environments with certain implementations of the memcmp function, allows remote attackers to bypass authentication by repeatedly authenticating with the same incorrect password, which eventually causes a token comparison to succeed due to an improperly-checked return value.",
+   "published": "2012-06-26T18:00:00.000Z",
+   "updated": "2024-08-06T19:26:07.691Z",
+   "cwes": [],
+   "cvss_candidates": [],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "imputed-from-description",
+    "cvss_score": null,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "authbypass",
+    "p": 0.571,
+    "system_level": false,
+    "evidence": [
+     "no CVSS v3 in the CVE record: vector imputed from the description (flagged)"
+    ]
+   },
+   "kev": null,
+   "instances": [
+    {
+     "host": "H20",
+     "zone": "db-zone",
+     "service": "mysql",
+     "port": 3306,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "strict": [],
+   "alt_rule": "authbypass",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2016-5195": {
+   "cve": "CVE-2016-5195",
+   "title": "",
+   "description": "Race condition in mm/gup.c in the Linux kernel 2.x through 4.x before 4.8.3 allows local users to gain privileges by leveraging incorrect handling of a copy-on-write (COW) feature to write to a read-only memory mapping, as exploited in the wild in October 2016, aka \"Dirty COW.\"",
+   "published": "2016-11-10T21:00:00.000Z",
+   "updated": "2025-11-04T16:09:08.278Z",
+   "cwes": [
+    {
+     "id": "CWE-362",
+     "name": "CWE-362 Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "score": 7
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 7,
+    "av_eff": "local",
+    "pr_eff": "L",
+    "consequence": "lpe",
+    "p": 0.417,
+    "system_level": true,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2022-03-03",
+    "ransomware": "Unknown",
+    "name": "Linux Kernel Race Condition Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H20",
+     "zone": "db-zone",
+     "service": "kernel",
+     "port": 0,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "strict": [],
+   "alt_rule": "lpe",
+   "alt": [
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation",
+     "tactics": [
+      "privilege-escalation"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1068"
+    }
+   ]
+  },
+  "CVE-2017-0144": {
+   "cve": "CVE-2017-0144",
+   "title": "",
+   "description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"Windows SMB Remote Code Execution Vulnerability.\" This vulnerability is different from those described in CVE-2017-0143, CVE-2017-0145, CVE-2017-0146, and CVE-2017-0148.",
+   "published": "2017-03-17T00:00:00.000Z",
+   "updated": "2026-08-14T03:55:34.749Z",
+   "cwes": [],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "score": 8.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 8.8,
+    "av_eff": "network",
+    "pr_eff": "L",
+    "consequence": "rce",
+    "p": 0.729,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2022-02-10",
+    "ransomware": "Known",
+    "name": "Microsoft SMBv1 Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H07",
+     "zone": "corp-lan",
+     "service": "smb",
+     "port": 445,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "strict": [],
+   "alt_rule": "rce_internal",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2017-5638": {
+   "cve": "CVE-2017-5638",
+   "title": "",
+   "description": "The Jakarta Multipart parser in Apache Struts 2 2.3.x before 2.3.32 and 2.5.x before 2.5.10.1 has incorrect exception handling and error-message generation during file-upload attempts, which allows remote attackers to execute arbitrary commands via a crafted Content-Type, Content-Disposition, or Content-Length HTTP header, as exploited in the wild in March 2017 with a Content-Type header containing a #cmd= string.",
+   "published": "2017-03-11T02:11:00.000Z",
+   "updated": "2025-10-21T23:55:46.106Z",
+   "cwes": [
+    {
+     "id": "CWE-755",
+     "name": "CWE-755 Improper Handling of Exceptional Conditions"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "score": 9.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 9.8,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2021-11-03",
+    "ransomware": "Known",
+    "name": "Apache Struts Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H17",
+     "zone": "server-lan",
+     "service": "http",
+     "port": 8080,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CWE-755 has no CAPEC entry in the pinned CAPEC data",
+   "strict": [],
+   "alt_rule": "rce_internal",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2017-7494": {
+   "cve": "CVE-2017-7494",
+   "title": "",
+   "description": "Samba since version 3.5.0 and before 4.6.4, 4.5.10 and 4.4.14 is vulnerable to remote code execution vulnerability, allowing a malicious client to upload a shared library to a writable share, and then cause the server to load and execute it.",
+   "published": "2017-05-30T18:00:00.000Z",
+   "updated": "2025-10-21T23:55:40.089Z",
+   "cwes": [
+    {
+     "id": "CWE-94",
+     "name": "CWE-94 Improper Control of Generation of Code ('Code Injection')"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "score": 9.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 9.8,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2023-03-30",
+    "ransomware": "Known",
+    "name": "Samba Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H14",
+     "zone": "server-lan",
+     "service": "smb",
+     "port": 445,
+     "public": false
+    }
+   ],
+   "strict_status": "MAPPED",
+   "strict_reason": "",
+   "strict": [
+    {
+     "cwe": "CWE-94",
+     "capec": "CAPEC-35",
+     "technique": {
+      "id": "T1027.006",
+      "name": "HTML Smuggling",
+      "tactics": [
+       "stealth"
+      ],
+      "stride": [
+       "R",
+       "T"
+      ],
+      "stride_rule": "tactic rule: stealth"
+     }
+    },
+    {
+     "cwe": "CWE-94",
+     "capec": "CAPEC-35",
+     "technique": {
+      "id": "T1027.009",
+      "name": "Embedded Payloads",
+      "tactics": [
+       "stealth"
+      ],
+      "stride": [
+       "R",
+       "T"
+      ],
+      "stride_rule": "tactic rule: stealth"
+     }
+    },
+    {
+     "cwe": "CWE-94",
+     "capec": "CAPEC-35",
+     "technique": {
+      "id": "T1564.009",
+      "name": "Resource Forking",
+      "tactics": [
+       "stealth"
+      ],
+      "stride": [
+       "R",
+       "T"
+      ],
+      "stride_rule": "tactic rule: stealth"
+     }
+    }
+   ],
+   "alt_rule": "rce_internal",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2018-15473": {
+   "cve": "CVE-2018-15473",
+   "title": "",
+   "description": "OpenSSH through 7.7 is prone to a user enumeration vulnerability due to not delaying bailout for an invalid authenticating user until after the packet containing the request has been fully parsed, related to auth2-gss.c, auth2-hostbased.c, and auth2-pubkey.c.",
+   "published": "2018-08-17T00:00:00.000Z",
+   "updated": "2025-12-17T21:22:47.283Z",
+   "cwes": [
+    {
+     "id": "CWE-362",
+     "name": "CWE-362 Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition')"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "score": 5.9
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 5.9,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "enumeration",
+    "p": 0.571,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": null,
+   "instances": [
+    {
+     "host": "H26",
+     "zone": "mgmt",
+     "service": "ssh",
+     "port": 22,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "strict": [],
+   "alt_rule": "enumeration",
+   "alt": [
+    {
+     "id": "T1589",
+     "name": "Gather Victim Identity Information",
+     "tactics": [
+      "reconnaissance"
+     ],
+     "stride": [
+      "I"
+     ],
+     "stride_rule": "tactic rule: reconnaissance"
+    }
+   ]
+  },
+  "CVE-2018-7600": {
+   "cve": "CVE-2018-7600",
+   "title": "",
+   "description": "Drupal before 7.58, 8.x before 8.3.9, 8.4.x before 8.4.6, and 8.5.x before 8.5.1 allows remote attackers to execute arbitrary code because of an issue affecting multiple subsystems with default or common module configurations.",
+   "published": "2018-03-29T07:00:00.000Z",
+   "updated": "2025-10-21T23:45:52.444Z",
+   "cwes": [
+    {
+     "id": "CWE-20",
+     "name": "CWE-20 Improper Input Validation"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "score": 9.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 9.8,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2021-11-03",
+    "ransomware": "Known",
+    "name": "Drupal Core Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H24",
+     "zone": "dev-lan",
+     "service": "http",
+     "port": 80,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CWE-20 skipped: generic class-level weakness (51 CAPEC entries)",
+   "strict": [],
+   "alt_rule": "rce_internal",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2019-0708": {
+   "cve": "CVE-2019-0708",
+   "title": "",
+   "description": "A remote code execution vulnerability exists in Remote Desktop Services formerly known as Terminal Services when an unauthenticated attacker connects to the target system using RDP and sends specially crafted requests, aka 'Remote Desktop Services Remote Code Execution Vulnerability'.",
+   "published": "2019-05-16T18:17:00.000Z",
+   "updated": "2025-10-21T23:45:37.137Z",
+   "cwes": [
+    {
+     "id": "CWE-416",
+     "name": "CWE-416 Use After Free"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "score": 9.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 9.8,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2021-11-03",
+    "ransomware": "Known",
+    "name": "Microsoft Remote Desktop Services Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H08",
+     "zone": "corp-lan",
+     "service": "rdp",
+     "port": 3389,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CWE-416 has no CAPEC entry in the pinned CAPEC data",
+   "strict": [],
+   "alt_rule": "rce_internal",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2019-11510": {
+   "cve": "CVE-2019-11510",
+   "title": "",
+   "description": "In Pulse Secure Pulse Connect Secure (PCS) 8.2 before 8.2R12.1, 8.3 before 8.3R7.1, and 9.0 before 9.0R3.4, an unauthenticated remote attacker can send a specially crafted URI to perform an arbitrary file reading vulnerability .",
+   "published": "2019-05-08T16:18:28.000Z",
+   "updated": "2025-10-21T23:45:37.755Z",
+   "cwes": [
+    {
+     "id": "CWE-22",
+     "name": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "CNA:mitre",
+     "version": "3.0",
+     "vector": "CVSS:3.0/AC:L/AV:N/A:H/C:H/I:H/PR:L/S:C/UI:N",
+     "score": 9.9
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.0/AC:L/AV:N/A:H/C:H/I:H/PR:L/S:C/UI:N",
+    "vector_source": "CNA:mitre",
+    "cvss_score": 9.9,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": [
+     "only CVSS 3.0 available (CNA:mitre)",
+     "text states 'unauthenticated': PR L -> N",
+     "vector impact C:H/I:H: modelled as code execution / credential theft giving service-account access"
+    ]
+   },
+   "kev": {
+    "added": "2021-11-03",
+    "ransomware": "Known",
+    "name": "Ivanti Pulse Connect Secure Arbitrary File Read Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H04",
+     "zone": "dmz",
+     "service": "https",
+     "port": 443,
+     "public": true
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "strict": [],
+   "alt_rule": "rce_public",
+   "alt": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application",
+     "tactics": [
+      "initial-access"
+     ],
+     "stride": [
+      "E",
+      "T"
+     ],
+     "stride_rule": "technique override for T1190"
+    }
+   ]
+  },
+  "CVE-2020-1472": {
+   "cve": "CVE-2020-1472",
+   "title": "Netlogon Elevation of Privilege Vulnerability",
+   "description": "An elevation of privilege vulnerability exists when an attacker establishes a vulnerable Netlogon secure channel connection to a domain controller, using the Netlogon Remote Protocol (MS-NRPC). An attacker who successfully exploited the vulnerability could run a specially crafted application on a device on the network.\nTo exploit the vulnerability, an unauthenticated attacker would be required to use MS-NRPC to connect to a domain controller to obtain domain administrator access.\nMicrosoft is addressing the vulnerability in a phased two-part rollout. These updates address the vulnerability by modifying how Netlogon handles the usage of Netlogon secure channels.\nFor guidelines on how to manage the changes required for this vulnerability and more information on the phased rollout, see  How to manage the changes in Netlogon secure channel connections associated with CVE-2020-1472 (updated September 28, 2020).\nWhen the second phase of Windows updates become available in Q1 2021, customers will be notified via a revision to this security vulnerability. If you wish to be notified when these updates are released, we recommend that you register for the security notifications mailer to be alerted of content changes to this advisory. See Microsoft Technical Security Notifications.",
+   "published": "2020-08-17T19:13:05.000Z",
+   "updated": "2025-10-21T23:35:37.656Z",
+   "cwes": [],
+   "cvss_candidates": [
+    {
+     "source": "CNA:microsoft",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C",
+     "score": 5.5
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C",
+    "vector_source": "CNA:microsoft",
+    "cvss_score": 5.5,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "remote_privesc",
+    "p": 1.0,
+    "system_level": true,
+    "evidence": [
+     "vector says AV:L but the vulnerable service listens on port 445: treated as network-reachable",
+     "text states 'unauthenticated': PR L -> N",
+     "vector impact is C:H/I:N/A:N but text states privilege escalation: consequence = remote_privesc"
+    ]
+   },
+   "kev": {
+    "added": "2021-11-03",
+    "ransomware": "Known",
+    "name": "Microsoft Netlogon Privilege Escalation Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H13",
+     "zone": "server-lan",
+     "service": "netlogon",
+     "port": 445,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "strict": [],
+   "alt_rule": "remote_privesc",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2021-22205": {
+   "cve": "CVE-2021-22205",
+   "title": "",
+   "description": "An issue has been discovered in GitLab CE/EE affecting all versions starting from 11.9. GitLab was not properly validating image files that were passed to a file parser which resulted in a remote command execution.",
+   "published": "2021-04-23T17:39:36.000Z",
+   "updated": "2026-08-06T03:55:21.716Z",
+   "cwes": [
+    {
+     "id": "CWE-94",
+     "name": "CWE-94 Improper Control of Generation of Code ('Code Injection')"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "CNA:GitLab",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "score": 10
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "vector_source": "CNA:GitLab",
+    "cvss_score": 10,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2021-11-03",
+    "ransomware": "Known",
+    "name": "GitLab Community and Enterprise Editions Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H16",
+     "zone": "server-lan",
+     "service": "https",
+     "port": 443,
+     "public": false
+    }
+   ],
+   "strict_status": "MAPPED",
+   "strict_reason": "",
+   "strict": [
+    {
+     "cwe": "CWE-94",
+     "capec": "CAPEC-35",
+     "technique": {
+      "id": "T1027.006",
+      "name": "HTML Smuggling",
+      "tactics": [
+       "stealth"
+      ],
+      "stride": [
+       "R",
+       "T"
+      ],
+      "stride_rule": "tactic rule: stealth"
+     }
+    },
+    {
+     "cwe": "CWE-94",
+     "capec": "CAPEC-35",
+     "technique": {
+      "id": "T1027.009",
+      "name": "Embedded Payloads",
+      "tactics": [
+       "stealth"
+      ],
+      "stride": [
+       "R",
+       "T"
+      ],
+      "stride_rule": "tactic rule: stealth"
+     }
+    },
+    {
+     "cwe": "CWE-94",
+     "capec": "CAPEC-35",
+     "technique": {
+      "id": "T1564.009",
+      "name": "Resource Forking",
+      "tactics": [
+       "stealth"
+      ],
+      "stride": [
+       "R",
+       "T"
+      ],
+      "stride_rule": "tactic rule: stealth"
+     }
+    }
+   ],
+   "alt_rule": "rce_internal",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2021-26855": {
+   "cve": "CVE-2021-26855",
+   "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "description": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "published": "2021-03-02T23:55:26.000Z",
+   "updated": "2026-08-19T16:30:15.282Z",
+   "cwes": [
+    {
+     "id": "CWE-918",
+     "name": "CWE-918 Server-Side Request Forgery (SSRF)"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "CNA:microsoft",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C",
+     "score": 9.1
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C",
+    "vector_source": "CNA:microsoft",
+    "cvss_score": 9.1,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2021-11-03",
+    "ransomware": "Known",
+    "name": "Microsoft Exchange Server Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H03",
+     "zone": "dmz",
+     "service": "https",
+     "port": 443,
+     "public": true
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "strict": [],
+   "alt_rule": "rce_public",
+   "alt": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application",
+     "tactics": [
+      "initial-access"
+     ],
+     "stride": [
+      "E",
+      "T"
+     ],
+     "stride_rule": "technique override for T1190"
+    }
+   ]
+  },
+  "CVE-2021-3156": {
+   "cve": "CVE-2021-3156",
+   "title": "",
+   "description": "Sudo before 1.9.5p2 contains an off-by-one error that can result in a heap-based buffer overflow, which allows privilege escalation to root via \"sudoedit -s\" and a command-line argument that ends with a single backslash character.",
+   "published": "2021-01-26T00:00:00.000Z",
+   "updated": "2025-10-21T23:35:29.600Z",
+   "cwes": [
+    {
+     "id": "CWE-193",
+     "name": "CWE-193 Off-by-one Error"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "score": 7.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 7.8,
+    "av_eff": "local",
+    "pr_eff": "L",
+    "consequence": "lpe",
+    "p": 0.729,
+    "system_level": true,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2022-04-06",
+    "ransomware": "Unknown",
+    "name": "Sudo Heap-Based Buffer Overflow Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H11",
+     "zone": "corp-lan",
+     "service": "sudo",
+     "port": 0,
+     "public": false
+    },
+    {
+     "host": "H25",
+     "zone": "dev-lan",
+     "service": "sudo",
+     "port": 0,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CWE-193 has no CAPEC entry in the pinned CAPEC data",
+   "strict": [],
+   "alt_rule": "lpe",
+   "alt": [
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation",
+     "tactics": [
+      "privilege-escalation"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1068"
+    }
+   ]
+  },
+  "CVE-2021-34527": {
+   "cve": "CVE-2021-34527",
+   "title": "Windows Print Spooler Remote Code Execution Vulnerability",
+   "description": "A remote code execution vulnerability exists when the Windows Print Spooler service improperly performs privileged file operations. An attacker who successfully exploited this vulnerability could run arbitrary code with SYSTEM privileges. An attacker could then install programs; view, change, or delete data; or create new accounts with full user rights.\nUPDATE July 7, 2021: The security update for Windows Server 2012, Windows Server 2016 and Windows 10, Version 1607 have been released. Please see the Security Updates table for the applicable update for your system. We recommend that you install these updates immediately. If you are unable to install these updates, see the FAQ and Workaround sections in this CVE for information on how to help protect your system from this vulnerability.\nIn addition to installing the updates, in order to secure your system, you must confirm that the following registry settings are set to 0 (zero) or are not defined (Note: These registry keys do not exist by default, and therefore are already at the secure setting.), also that your Group Policy setting are correct (see FAQ):\n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows NT\\Printers\\PointAndPrint\nNoWarningNoElevationOnInstall = 0 (DWORD) or not defined (default setting)\nUpdatePromptSettings = 0 (DWORD) or not defined (default setting)\n\nHaving NoWarningNoElevationOnInstall set to 1 makes your system vulnerable by design.\nUPDATE July 6, 2021: Microsoft has completed the investigation and has released security updates to address this vulnerability. Please see the Security Updates table for the applicable update for your system. We recommend that you install these updates immediately. If you are unable to install these updates, see the FAQ and Workaround sections in this CVE for information on how to help protect your system from this vulnerability. See also KB5005010: Restricting installation of new printer drivers after applying the July 6, 2021 updates.\nNote that the security updates released on and after July 6, 2021 contain protections for CVE-2021-1675 and the additional remote code execution exploit in the Windows Print Spooler service known as “PrintNightmare”, documented in CVE-2021-34527.",
+   "published": "2021-07-02T21:25:11.000Z",
+   "updated": "2026-08-10T15:12:05.065Z",
+   "cwes": [],
+   "cvss_candidates": [
+    {
+     "source": "CNA:microsoft",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+     "score": 8.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+    "vector_source": "CNA:microsoft",
+    "cvss_score": 8.8,
+    "av_eff": "network",
+    "pr_eff": "L",
+    "consequence": "rce",
+    "p": 0.729,
+    "system_level": true,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2021-11-03",
+    "ransomware": "Known",
+    "name": "Microsoft Windows Print Spooler Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H10",
+     "zone": "corp-lan",
+     "service": "spooler",
+     "port": 445,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "strict": [],
+   "alt_rule": "rce_internal",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2021-4034": {
+   "cve": "CVE-2021-4034",
+   "title": "",
+   "description": "A local privilege escalation vulnerability was found on polkit's pkexec utility. The pkexec application is a setuid tool designed to allow unprivileged users to run commands as privileged users according predefined policies. The current version of pkexec doesn't handle the calling parameters count correctly and ends trying to execute environment variables as commands. An attacker can leverage this by crafting environment variables in such a way it'll induce pkexec to execute arbitrary code. When successfully executed the attack can cause a local privilege escalation given unprivileged users administrative rights on the target machine.",
+   "published": "2022-01-28T00:00:00.000Z",
+   "updated": "2026-08-15T03:55:29.140Z",
+   "cwes": [
+    {
+     "id": "CWE-787",
+     "name": "(CWE-787|CWE-125)"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "score": 7.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 7.8,
+    "av_eff": "local",
+    "pr_eff": "L",
+    "consequence": "lpe",
+    "p": 0.729,
+    "system_level": true,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2022-06-27",
+    "ransomware": "Known",
+    "name": "Red Hat Polkit Out-of-Bounds Read and Write Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H09",
+     "zone": "corp-lan",
+     "service": "polkit",
+     "port": 0,
+     "public": false
+    },
+    {
+     "host": "H21",
+     "zone": "db-zone",
+     "service": "polkit",
+     "port": 0,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CWE-787 has no CAPEC entry in the pinned CAPEC data",
+   "strict": [],
+   "alt_rule": "lpe",
+   "alt": [
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation",
+     "tactics": [
+      "privilege-escalation"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1068"
+    }
+   ]
+  },
+  "CVE-2021-41773": {
+   "cve": "CVE-2021-41773",
+   "title": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49",
+   "description": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013.",
+   "published": "2021-10-05T08:40:12.000Z",
+   "updated": "2025-10-21T23:25:30.864Z",
+   "cwes": [
+    {
+     "id": "CWE-22",
+     "name": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "score": 7.5
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 7.5,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": [
+     "vector impact is C:H/I:N/A:N but CVE/KEV text confirms code execution: consequence = rce"
+    ]
+   },
+   "kev": {
+    "added": "2021-11-03",
+    "ransomware": "Known",
+    "name": "Apache HTTP Server Path Traversal Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H01",
+     "zone": "dmz",
+     "service": "https",
+     "port": 443,
+     "public": true
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "strict": [],
+   "alt_rule": "rce_public",
+   "alt": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application",
+     "tactics": [
+      "initial-access"
+     ],
+     "stride": [
+      "E",
+      "T"
+     ],
+     "stride_rule": "technique override for T1190"
+    }
+   ]
+  },
+  "CVE-2021-43798": {
+   "cve": "CVE-2021-43798",
+   "title": "Grafana path traversal",
+   "description": "Grafana is an open-source platform for monitoring and observability. Grafana versions 8.0.0-beta1 through 8.3.0 (except for patched versions) iss vulnerable to directory traversal, allowing access to local files. The vulnerable URL path is: `<grafana_host_url>/public/plugins//`, where is the plugin ID for any installed plugin. At no time has Grafana Cloud been vulnerable. Users are advised to upgrade to patched versions 8.0.7, 8.1.8, 8.2.7, or 8.3.1. The GitHub Security Advisory contains more information about vulnerable URL paths, mitigation, and the disclosure timeline.",
+   "published": "2021-12-07T18:25:10.000Z",
+   "updated": "2025-10-21T23:25:24.009Z",
+   "cwes": [
+    {
+     "id": "CWE-22",
+     "name": "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "CNA:GitHub_M",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "score": 7.5
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "vector_source": "CNA:GitHub_M",
+    "cvss_score": 7.5,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "info_disclosure",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2025-10-09",
+    "ransomware": "Unknown",
+    "name": "Grafana Path Traversal Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H27",
+     "zone": "mgmt",
+     "service": "http",
+     "port": 3000,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "strict": [],
+   "alt_rule": "info_disclosure",
+   "alt": [
+    {
+     "id": "T1552.001",
+     "name": "Credentials In Files",
+     "tactics": [
+      "credential-access"
+     ],
+     "stride": [
+      "I"
+     ],
+     "stride_rule": "technique override inherited from T1552"
+    }
+   ]
+  },
+  "CVE-2021-44228": {
+   "cve": "CVE-2021-44228",
+   "title": "Apache Log4j2 JNDI features do not protect against attacker controlled LDAP and other JNDI related endpoints",
+   "description": "Apache Log4j2 2.0-beta9 through 2.15.0 (excluding security releases 2.12.2, 2.12.3, and 2.3.1) JNDI features used in configuration, log messages, and parameters do not protect against attacker controlled LDAP and other JNDI related endpoints. An attacker who can control log messages or log message parameters can execute arbitrary code loaded from LDAP servers when message lookup substitution is enabled. From log4j 2.15.0, this behavior has been disabled by default. From version 2.16.0 (along with 2.12.2, 2.12.3, and 2.3.1), this functionality has been completely removed. Note that this vulnerability is specific to log4j-core and does not affect log4net, log4cxx, or other Apache Logging Services projects.",
+   "published": "2021-12-10T00:00:00.000Z",
+   "updated": "2025-10-21T23:25:23.121Z",
+   "cwes": [
+    {
+     "id": "CWE-502",
+     "name": "CWE-502 Deserialization of Untrusted Data"
+    },
+    {
+     "id": "CWE-400",
+     "name": "CWE-400 Uncontrolled Resource Consumption"
+    },
+    {
+     "id": "CWE-20",
+     "name": "CWE-20 Improper Input Validation"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "score": 10
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 10,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2021-12-10",
+    "ransomware": "Known",
+    "name": "Apache Log4j2 Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H19",
+     "zone": "server-lan",
+     "service": "logstash",
+     "port": 5044,
+     "public": false
+    }
+   ],
+   "strict_status": "MAPPED",
+   "strict_reason": "CWE-20 skipped: generic class-level weakness (51 CAPEC entries)",
+   "strict": [
+    {
+     "cwe": "CWE-400",
+     "capec": "CAPEC-227",
+     "technique": {
+      "id": "T1499",
+      "name": "Endpoint Denial of Service",
+      "tactics": [
+       "impact"
+      ],
+      "stride": [
+       "D",
+       "T"
+      ],
+      "stride_rule": "tactic rule: impact"
+     }
+    }
+   ],
+   "alt_rule": "rce_internal",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2022-0847": {
+   "cve": "CVE-2022-0847",
+   "title": "",
+   "description": "A flaw was found in the way the \"flags\" member of the new pipe buffer structure was lacking proper initialization in copy_page_to_iter_pipe and push_pipe functions in the Linux kernel and could thus contain stale values. An unprivileged local user could use this flaw to write to pages in the page cache backed by read only files and as such escalate their privileges on the system.",
+   "published": "2022-03-07T00:00:00.000Z",
+   "updated": "2025-10-21T23:15:44.668Z",
+   "cwes": [
+    {
+     "id": "CWE-665",
+     "name": "CWE-665->CWE-281"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "score": 7.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 7.8,
+    "av_eff": "local",
+    "pr_eff": "L",
+    "consequence": "lpe",
+    "p": 0.729,
+    "system_level": true,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2022-04-25",
+    "ransomware": "Unknown",
+    "name": "Linux Kernel Privilege Escalation Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H18",
+     "zone": "server-lan",
+     "service": "kernel",
+     "port": 0,
+     "public": false
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "strict": [],
+   "alt_rule": "lpe",
+   "alt": [
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation",
+     "tactics": [
+      "privilege-escalation"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1068"
+    }
+   ]
+  },
+  "CVE-2022-22965": {
+   "cve": "CVE-2022-22965",
+   "title": "",
+   "description": "A Spring MVC or Spring WebFlux application running on JDK 9+ may be vulnerable to remote code execution (RCE) via data binding. The specific exploit requires the application to run on Tomcat as a WAR deployment. If the application is deployed as a Spring Boot executable jar, i.e. the default, it is not vulnerable to the exploit. However, the nature of the vulnerability is more general, and there may be other ways to exploit it.",
+   "published": "2022-04-01T22:17:30.000Z",
+   "updated": "2025-10-21T23:15:42.792Z",
+   "cwes": [
+    {
+     "id": "CWE-94",
+     "name": "CWE-94: Improper Control of Generation of Code ('Code Injection')"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "score": 9.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 9.8,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2022-04-04",
+    "ransomware": "Unknown",
+    "name": "Spring Framework JDK 9+ Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H23",
+     "zone": "dev-lan",
+     "service": "http",
+     "port": 8080,
+     "public": false
+    }
+   ],
+   "strict_status": "MAPPED",
+   "strict_reason": "",
+   "strict": [
+    {
+     "cwe": "CWE-94",
+     "capec": "CAPEC-35",
+     "technique": {
+      "id": "T1027.006",
+      "name": "HTML Smuggling",
+      "tactics": [
+       "stealth"
+      ],
+      "stride": [
+       "R",
+       "T"
+      ],
+      "stride_rule": "tactic rule: stealth"
+     }
+    },
+    {
+     "cwe": "CWE-94",
+     "capec": "CAPEC-35",
+     "technique": {
+      "id": "T1027.009",
+      "name": "Embedded Payloads",
+      "tactics": [
+       "stealth"
+      ],
+      "stride": [
+       "R",
+       "T"
+      ],
+      "stride_rule": "tactic rule: stealth"
+     }
+    },
+    {
+     "cwe": "CWE-94",
+     "capec": "CAPEC-35",
+     "technique": {
+      "id": "T1564.009",
+      "name": "Resource Forking",
+      "tactics": [
+       "stealth"
+      ],
+      "stride": [
+       "R",
+       "T"
+      ],
+      "stride_rule": "tactic rule: stealth"
+     }
+    }
+   ],
+   "alt_rule": "rce_internal",
+   "alt": [
+    {
+     "id": "T1210",
+     "name": "Exploitation of Remote Services",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "E"
+     ],
+     "stride_rule": "technique override for T1210"
+    }
+   ]
+  },
+  "CVE-2022-26134": {
+   "cve": "CVE-2022-26134",
+   "title": "",
+   "description": "In affected versions of Confluence Server and Data Center, an OGNL injection vulnerability exists that would allow an unauthenticated attacker to execute arbitrary code on a Confluence Server or Data Center instance. The affected versions are from 1.3.0 before 7.4.17, from 7.13.0 before 7.13.7, from 7.14.0 before 7.14.3, from 7.15.0 before 7.15.2, from 7.16.0 before 7.16.4, from 7.17.0 before 7.17.4, and from 7.18.0 before 7.18.1.",
+   "published": "2022-06-03T21:51:57.134Z",
+   "updated": "2025-10-21T23:15:38.769Z",
+   "cwes": [
+    {
+     "id": "CWE-917",
+     "name": "CWE-917 Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection')"
+    }
+   ],
+   "cvss_candidates": [
+    {
+     "source": "ADP:CISA-ADP",
+     "version": "3.1",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "score": 9.8
+    }
+   ],
+   "class": {
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "vector_source": "ADP:CISA-ADP",
+    "cvss_score": 9.8,
+    "av_eff": "network",
+    "pr_eff": "N",
+    "consequence": "rce",
+    "p": 1.0,
+    "system_level": false,
+    "evidence": []
+   },
+   "kev": {
+    "added": "2022-06-02",
+    "ransomware": "Known",
+    "name": "Atlassian Confluence Server and Data Center Remote Code Execution Vulnerability"
+   },
+   "instances": [
+    {
+     "host": "H15",
+     "zone": "server-lan",
+     "service": "http",
+     "port": 8090,
+     "public": true
+    }
+   ],
+   "strict_status": "UNMAPPED",
+   "strict_reason": "CWE-917 has no CAPEC entry in the pinned CAPEC data",
+   "strict": [],
+   "alt_rule": "rce_public",
+   "alt": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application",
+     "tactics": [
+      "initial-access"
+     ],
+     "stride": [
+      "E",
+      "T"
+     ],
+     "stride_rule": "technique override for T1190"
+    }
+   ]
+  }
+ },
+ "weaknesses": {
+  "MC1": {
+   "id": "MC1",
+   "kind": "MC",
+   "label": "Default administrator credentials on printer web UI",
+   "host": "H12",
+   "zone": "corp-lan",
+   "cwe": "CWE-798",
+   "capec_for_p": "CAPEC-70",
+   "capec_likelihood": "Medium",
+   "cwe_reason": "CWE-1392 (Use of Default Credentials) is the precise weakness but has no CAPEC cross-reference in the pinned CAPEC data; CWE-798 is the closest weakness with one (CAPEC-70).",
+   "strict": [
+    {
+     "cwe": "CWE-798",
+     "capec": "CAPEC-191",
+     "technique": {
+      "id": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "technique override inherited from T1552"
+     }
+    },
+    {
+     "cwe": "CWE-798",
+     "capec": "CAPEC-70",
+     "technique": {
+      "id": "T1078.001",
+      "name": "Default Accounts",
+      "tactics": [
+       "stealth",
+       "persistence",
+       "privilege-escalation",
+       "initial-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1078"
+     }
+    }
+   ],
+   "alt": [
+    {
+     "id": "T1078.001",
+     "name": "Default Accounts",
+     "tactics": [
+      "stealth",
+      "persistence",
+      "privilege-escalation",
+      "initial-access"
+     ],
+     "stride": [
+      "S"
+     ],
+     "stride_rule": "technique override inherited from T1078"
+    }
+   ],
+   "strict_status": "MAPPED"
+  },
+  "MC2": {
+   "id": "MC2",
+   "kind": "MC",
+   "label": "SSH password authentication without lockout on jump host",
+   "host": "H26",
+   "zone": "mgmt",
+   "cwe": "CWE-307",
+   "capec_for_p": "CAPEC-49",
+   "capec_likelihood": "Medium",
+   "cwe_reason": "Improper Restriction of Excessive Authentication Attempts",
+   "strict": [
+    {
+     "cwe": "CWE-307",
+     "capec": "CAPEC-49",
+     "technique": {
+      "id": "T1110.001",
+      "name": "Password Guessing",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1110"
+     }
+    },
+    {
+     "cwe": "CWE-307",
+     "capec": "CAPEC-560",
+     "technique": {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+       "stealth",
+       "persistence",
+       "privilege-escalation",
+       "initial-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override for T1078"
+     }
+    },
+    {
+     "cwe": "CWE-307",
+     "capec": "CAPEC-565",
+     "technique": {
+      "id": "T1110.003",
+      "name": "Password Spraying",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1110"
+     }
+    },
+    {
+     "cwe": "CWE-307",
+     "capec": "CAPEC-600",
+     "technique": {
+      "id": "T1110.004",
+      "name": "Credential Stuffing",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1110"
+     }
+    },
+    {
+     "cwe": "CWE-307",
+     "capec": "CAPEC-652",
+     "technique": {
+      "id": "T1558",
+      "name": "Steal or Forge Kerberos Tickets",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    }
+   ],
+   "alt": [
+    {
+     "id": "T1110.001",
+     "name": "Password Guessing",
+     "tactics": [
+      "credential-access"
+     ],
+     "stride": [
+      "S"
+     ],
+     "stride_rule": "technique override inherited from T1110"
+    }
+   ],
+   "strict_status": "MAPPED"
+  },
+  "T1": {
+   "id": "T1",
+   "kind": "TRUST",
+   "label": "SSH private key usable from source host",
+   "host": "H26",
+   "zone": "mgmt",
+   "cwe": "CWE-522",
+   "capec_for_p": null,
+   "capec_likelihood": null,
+   "cwe_reason": "Insufficiently Protected Credentials",
+   "strict": [
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-474",
+     "technique": {
+      "id": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "technique override inherited from T1552"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-509",
+     "technique": {
+      "id": "T1558.003",
+      "name": "Kerberoasting",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-551",
+     "technique": {
+      "id": "T1543",
+      "name": "Create or Modify System Process",
+      "tactics": [
+       "persistence",
+       "privilege-escalation"
+      ],
+      "stride": [
+       "T",
+       "E"
+      ],
+      "stride_rule": "tactic rule: persistence, privilege-escalation"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1021",
+      "name": "Remote Services",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override for T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+       "collection"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "tactic rule: collection"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1133",
+      "name": "External Remote Services",
+      "tactics": [
+       "persistence",
+       "initial-access"
+      ],
+      "stride": [
+       "T",
+       "E",
+       "S"
+      ],
+      "stride_rule": "tactic rule: persistence, initial-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-560",
+     "technique": {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+       "stealth",
+       "persistence",
+       "privilege-escalation",
+       "initial-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override for T1078"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-561",
+     "technique": {
+      "id": "T1021.002",
+      "name": "SMB/Windows Admin Shares",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override inherited from T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-600",
+     "technique": {
+      "id": "T1110.004",
+      "name": "Credential Stuffing",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1110"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-644",
+     "technique": {
+      "id": "T1550.002",
+      "name": "Pass the Hash",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-645",
+     "technique": {
+      "id": "T1550.003",
+      "name": "Pass the Ticket",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-652",
+     "technique": {
+      "id": "T1558",
+      "name": "Steal or Forge Kerberos Tickets",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    }
+   ],
+   "alt": [
+    {
+     "id": "T1552.004",
+     "name": "Private Keys",
+     "tactics": [
+      "credential-access"
+     ],
+     "stride": [
+      "I"
+     ],
+     "stride_rule": "technique override inherited from T1552"
+    },
+    {
+     "id": "T1021.004",
+     "name": "SSH",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "S",
+      "E"
+     ],
+     "stride_rule": "technique override inherited from T1021"
+    }
+   ],
+   "strict_status": "MAPPED"
+  },
+  "T2": {
+   "id": "T2",
+   "kind": "TRUST",
+   "label": "SSH private key usable from source host",
+   "host": "H26",
+   "zone": "mgmt",
+   "cwe": "CWE-522",
+   "capec_for_p": null,
+   "capec_likelihood": null,
+   "cwe_reason": "Insufficiently Protected Credentials",
+   "strict": [
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-474",
+     "technique": {
+      "id": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "technique override inherited from T1552"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-509",
+     "technique": {
+      "id": "T1558.003",
+      "name": "Kerberoasting",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-551",
+     "technique": {
+      "id": "T1543",
+      "name": "Create or Modify System Process",
+      "tactics": [
+       "persistence",
+       "privilege-escalation"
+      ],
+      "stride": [
+       "T",
+       "E"
+      ],
+      "stride_rule": "tactic rule: persistence, privilege-escalation"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1021",
+      "name": "Remote Services",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override for T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+       "collection"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "tactic rule: collection"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1133",
+      "name": "External Remote Services",
+      "tactics": [
+       "persistence",
+       "initial-access"
+      ],
+      "stride": [
+       "T",
+       "E",
+       "S"
+      ],
+      "stride_rule": "tactic rule: persistence, initial-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-560",
+     "technique": {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+       "stealth",
+       "persistence",
+       "privilege-escalation",
+       "initial-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override for T1078"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-561",
+     "technique": {
+      "id": "T1021.002",
+      "name": "SMB/Windows Admin Shares",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override inherited from T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-600",
+     "technique": {
+      "id": "T1110.004",
+      "name": "Credential Stuffing",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1110"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-644",
+     "technique": {
+      "id": "T1550.002",
+      "name": "Pass the Hash",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-645",
+     "technique": {
+      "id": "T1550.003",
+      "name": "Pass the Ticket",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-652",
+     "technique": {
+      "id": "T1558",
+      "name": "Steal or Forge Kerberos Tickets",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    }
+   ],
+   "alt": [
+    {
+     "id": "T1552.004",
+     "name": "Private Keys",
+     "tactics": [
+      "credential-access"
+     ],
+     "stride": [
+      "I"
+     ],
+     "stride_rule": "technique override inherited from T1552"
+    },
+    {
+     "id": "T1021.004",
+     "name": "SSH",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "S",
+      "E"
+     ],
+     "stride_rule": "technique override inherited from T1021"
+    }
+   ],
+   "strict_status": "MAPPED"
+  },
+  "T3": {
+   "id": "T3",
+   "kind": "TRUST",
+   "label": "Backup agent credentials",
+   "host": "H18",
+   "zone": "server-lan",
+   "cwe": "CWE-522",
+   "capec_for_p": null,
+   "capec_likelihood": null,
+   "cwe_reason": "Insufficiently Protected Credentials",
+   "strict": [
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-474",
+     "technique": {
+      "id": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "technique override inherited from T1552"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-509",
+     "technique": {
+      "id": "T1558.003",
+      "name": "Kerberoasting",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-551",
+     "technique": {
+      "id": "T1543",
+      "name": "Create or Modify System Process",
+      "tactics": [
+       "persistence",
+       "privilege-escalation"
+      ],
+      "stride": [
+       "T",
+       "E"
+      ],
+      "stride_rule": "tactic rule: persistence, privilege-escalation"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1021",
+      "name": "Remote Services",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override for T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+       "collection"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "tactic rule: collection"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1133",
+      "name": "External Remote Services",
+      "tactics": [
+       "persistence",
+       "initial-access"
+      ],
+      "stride": [
+       "T",
+       "E",
+       "S"
+      ],
+      "stride_rule": "tactic rule: persistence, initial-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-560",
+     "technique": {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+       "stealth",
+       "persistence",
+       "privilege-escalation",
+       "initial-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override for T1078"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-561",
+     "technique": {
+      "id": "T1021.002",
+      "name": "SMB/Windows Admin Shares",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override inherited from T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-600",
+     "technique": {
+      "id": "T1110.004",
+      "name": "Credential Stuffing",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1110"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-644",
+     "technique": {
+      "id": "T1550.002",
+      "name": "Pass the Hash",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-645",
+     "technique": {
+      "id": "T1550.003",
+      "name": "Pass the Ticket",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-652",
+     "technique": {
+      "id": "T1558",
+      "name": "Steal or Forge Kerberos Tickets",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    }
+   ],
+   "alt": [
+    {
+     "id": "T1552.001",
+     "name": "Credentials In Files",
+     "tactics": [
+      "credential-access"
+     ],
+     "stride": [
+      "I"
+     ],
+     "stride_rule": "technique override inherited from T1552"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts",
+     "tactics": [
+      "stealth",
+      "persistence",
+      "privilege-escalation",
+      "initial-access"
+     ],
+     "stride": [
+      "S"
+     ],
+     "stride_rule": "technique override for T1078"
+    }
+   ],
+   "strict_status": "MAPPED"
+  },
+  "T4": {
+   "id": "T4",
+   "kind": "TRUST",
+   "label": "CI deploy key",
+   "host": "H16",
+   "zone": "server-lan",
+   "cwe": "CWE-522",
+   "capec_for_p": null,
+   "capec_likelihood": null,
+   "cwe_reason": "Insufficiently Protected Credentials",
+   "strict": [
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-474",
+     "technique": {
+      "id": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "technique override inherited from T1552"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-509",
+     "technique": {
+      "id": "T1558.003",
+      "name": "Kerberoasting",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-551",
+     "technique": {
+      "id": "T1543",
+      "name": "Create or Modify System Process",
+      "tactics": [
+       "persistence",
+       "privilege-escalation"
+      ],
+      "stride": [
+       "T",
+       "E"
+      ],
+      "stride_rule": "tactic rule: persistence, privilege-escalation"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1021",
+      "name": "Remote Services",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override for T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+       "collection"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "tactic rule: collection"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1133",
+      "name": "External Remote Services",
+      "tactics": [
+       "persistence",
+       "initial-access"
+      ],
+      "stride": [
+       "T",
+       "E",
+       "S"
+      ],
+      "stride_rule": "tactic rule: persistence, initial-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-560",
+     "technique": {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+       "stealth",
+       "persistence",
+       "privilege-escalation",
+       "initial-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override for T1078"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-561",
+     "technique": {
+      "id": "T1021.002",
+      "name": "SMB/Windows Admin Shares",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override inherited from T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-600",
+     "technique": {
+      "id": "T1110.004",
+      "name": "Credential Stuffing",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1110"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-644",
+     "technique": {
+      "id": "T1550.002",
+      "name": "Pass the Hash",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-645",
+     "technique": {
+      "id": "T1550.003",
+      "name": "Pass the Ticket",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-652",
+     "technique": {
+      "id": "T1558",
+      "name": "Steal or Forge Kerberos Tickets",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    }
+   ],
+   "alt": [
+    {
+     "id": "T1552.004",
+     "name": "Private Keys",
+     "tactics": [
+      "credential-access"
+     ],
+     "stride": [
+      "I"
+     ],
+     "stride_rule": "technique override inherited from T1552"
+    },
+    {
+     "id": "T1021.004",
+     "name": "SSH",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "S",
+      "E"
+     ],
+     "stride_rule": "technique override inherited from T1021"
+    }
+   ],
+   "strict_status": "MAPPED"
+  },
+  "T5": {
+   "id": "T5",
+   "kind": "TRUST",
+   "label": "CI runner registration/API token",
+   "host": "H25",
+   "zone": "dev-lan",
+   "cwe": "CWE-522",
+   "capec_for_p": null,
+   "capec_likelihood": null,
+   "cwe_reason": "Insufficiently Protected Credentials",
+   "strict": [
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-474",
+     "technique": {
+      "id": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "technique override inherited from T1552"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-509",
+     "technique": {
+      "id": "T1558.003",
+      "name": "Kerberoasting",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-551",
+     "technique": {
+      "id": "T1543",
+      "name": "Create or Modify System Process",
+      "tactics": [
+       "persistence",
+       "privilege-escalation"
+      ],
+      "stride": [
+       "T",
+       "E"
+      ],
+      "stride_rule": "tactic rule: persistence, privilege-escalation"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1021",
+      "name": "Remote Services",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override for T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+       "collection"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "tactic rule: collection"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1133",
+      "name": "External Remote Services",
+      "tactics": [
+       "persistence",
+       "initial-access"
+      ],
+      "stride": [
+       "T",
+       "E",
+       "S"
+      ],
+      "stride_rule": "tactic rule: persistence, initial-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-560",
+     "technique": {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+       "stealth",
+       "persistence",
+       "privilege-escalation",
+       "initial-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override for T1078"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-561",
+     "technique": {
+      "id": "T1021.002",
+      "name": "SMB/Windows Admin Shares",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override inherited from T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-600",
+     "technique": {
+      "id": "T1110.004",
+      "name": "Credential Stuffing",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1110"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-644",
+     "technique": {
+      "id": "T1550.002",
+      "name": "Pass the Hash",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-645",
+     "technique": {
+      "id": "T1550.003",
+      "name": "Pass the Ticket",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-652",
+     "technique": {
+      "id": "T1558",
+      "name": "Steal or Forge Kerberos Tickets",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    }
+   ],
+   "alt": [
+    {
+     "id": "T1528",
+     "name": "Steal Application Access Token",
+     "tactics": [
+      "credential-access"
+     ],
+     "stride": [
+      "S",
+      "I"
+     ],
+     "stride_rule": "tactic rule: credential-access"
+    }
+   ],
+   "strict_status": "MAPPED"
+  },
+  "T6": {
+   "id": "T6",
+   "kind": "TRUST",
+   "label": "Cached domain-admin credentials on workstation",
+   "host": "H11",
+   "zone": "corp-lan",
+   "cwe": "CWE-522",
+   "capec_for_p": null,
+   "capec_likelihood": null,
+   "cwe_reason": "Insufficiently Protected Credentials",
+   "strict": [
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-474",
+     "technique": {
+      "id": "T1552.004",
+      "name": "Private Keys",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "technique override inherited from T1552"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-509",
+     "technique": {
+      "id": "T1558.003",
+      "name": "Kerberoasting",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-551",
+     "technique": {
+      "id": "T1543",
+      "name": "Create or Modify System Process",
+      "tactics": [
+       "persistence",
+       "privilege-escalation"
+      ],
+      "stride": [
+       "T",
+       "E"
+      ],
+      "stride_rule": "tactic rule: persistence, privilege-escalation"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1021",
+      "name": "Remote Services",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override for T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1114.002",
+      "name": "Remote Email Collection",
+      "tactics": [
+       "collection"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "tactic rule: collection"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-555",
+     "technique": {
+      "id": "T1133",
+      "name": "External Remote Services",
+      "tactics": [
+       "persistence",
+       "initial-access"
+      ],
+      "stride": [
+       "T",
+       "E",
+       "S"
+      ],
+      "stride_rule": "tactic rule: persistence, initial-access"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-560",
+     "technique": {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactics": [
+       "stealth",
+       "persistence",
+       "privilege-escalation",
+       "initial-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override for T1078"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-561",
+     "technique": {
+      "id": "T1021.002",
+      "name": "SMB/Windows Admin Shares",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "technique override inherited from T1021"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-600",
+     "technique": {
+      "id": "T1110.004",
+      "name": "Credential Stuffing",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1110"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-644",
+     "technique": {
+      "id": "T1550.002",
+      "name": "Pass the Hash",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-645",
+     "technique": {
+      "id": "T1550.003",
+      "name": "Pass the Ticket",
+      "tactics": [
+       "lateral-movement"
+      ],
+      "stride": [
+       "S",
+       "E"
+      ],
+      "stride_rule": "tactic rule: lateral-movement"
+     }
+    },
+    {
+     "cwe": "CWE-522",
+     "capec": "CAPEC-652",
+     "technique": {
+      "id": "T1558",
+      "name": "Steal or Forge Kerberos Tickets",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "S",
+       "I"
+      ],
+      "stride_rule": "tactic rule: credential-access"
+     }
+    }
+   ],
+   "alt": [
+    {
+     "id": "T1003",
+     "name": "OS Credential Dumping",
+     "tactics": [
+      "credential-access"
+     ],
+     "stride": [
+      "S",
+      "I"
+     ],
+     "stride_rule": "tactic rule: credential-access"
+    },
+    {
+     "id": "T1078.002",
+     "name": "Domain Accounts",
+     "tactics": [
+      "stealth",
+      "persistence",
+      "privilege-escalation",
+      "initial-access"
+     ],
+     "stride": [
+      "S"
+     ],
+     "stride_rule": "technique override inherited from T1078"
+    }
+   ],
+   "strict_status": "MAPPED"
+  },
+  "T7": {
+   "id": "T7",
+   "kind": "TRUST",
+   "label": "Domain-admin credentials accepted on target",
+   "host": "H13",
+   "zone": "server-lan",
+   "cwe": "CWE-250",
+   "capec_for_p": null,
+   "capec_likelihood": null,
+   "cwe_reason": "Execution with Unnecessary Privileges",
+   "strict": [],
+   "alt": [
+    {
+     "id": "T1078.002",
+     "name": "Domain Accounts",
+     "tactics": [
+      "stealth",
+      "persistence",
+      "privilege-escalation",
+      "initial-access"
+     ],
+     "stride": [
+      "S"
+     ],
+     "stride_rule": "technique override inherited from T1078"
+    },
+    {
+     "id": "T1021.002",
+     "name": "SMB/Windows Admin Shares",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "S",
+      "E"
+     ],
+     "stride_rule": "technique override inherited from T1021"
+    }
+   ],
+   "strict_status": "UNMAPPED"
+  },
+  "T8": {
+   "id": "T8",
+   "kind": "TRUST",
+   "label": "Domain-admin credentials accepted on target",
+   "host": "H13",
+   "zone": "server-lan",
+   "cwe": "CWE-250",
+   "capec_for_p": null,
+   "capec_likelihood": null,
+   "cwe_reason": "Execution with Unnecessary Privileges",
+   "strict": [],
+   "alt": [
+    {
+     "id": "T1078.002",
+     "name": "Domain Accounts",
+     "tactics": [
+      "stealth",
+      "persistence",
+      "privilege-escalation",
+      "initial-access"
+     ],
+     "stride": [
+      "S"
+     ],
+     "stride_rule": "technique override inherited from T1078"
+    },
+    {
+     "id": "T1021.002",
+     "name": "SMB/Windows Admin Shares",
+     "tactics": [
+      "lateral-movement"
+     ],
+     "stride": [
+      "S",
+      "E"
+     ],
+     "stride_rule": "technique override inherited from T1021"
+    }
+   ],
+   "strict_status": "UNMAPPED"
+  },
+  "T9": {
+   "id": "T9",
+   "kind": "TRUST",
+   "label": "Database credentials stored in application configuration",
+   "host": "H17",
+   "zone": "server-lan",
+   "cwe": "CWE-798",
+   "capec_for_p": null,
+   "capec_likelihood": null,
+   "cwe_reason": "Use of Hard-coded Credentials",
+   "strict": [
+    {
+     "cwe": "CWE-798",
+     "capec": "CAPEC-191",
+     "technique": {
+      "id": "T1552.001",
+      "name": "Credentials In Files",
+      "tactics": [
+       "credential-access"
+      ],
+      "stride": [
+       "I"
+      ],
+      "stride_rule": "technique override inherited from T1552"
+     }
+    },
+    {
+     "cwe": "CWE-798",
+     "capec": "CAPEC-70",
+     "technique": {
+      "id": "T1078.001",
+      "name": "Default Accounts",
+      "tactics": [
+       "stealth",
+       "persistence",
+       "privilege-escalation",
+       "initial-access"
+      ],
+      "stride": [
+       "S"
+      ],
+      "stride_rule": "technique override inherited from T1078"
+     }
+    }
+   ],
+   "alt": [
+    {
+     "id": "T1552.001",
+     "name": "Credentials In Files",
+     "tactics": [
+      "credential-access"
+     ],
+     "stride": [
+      "I"
+     ],
+     "stride_rule": "technique override inherited from T1552"
+    }
+   ],
+   "strict_status": "MAPPED"
+  }
+ },
+ "attack_tactics": [
+  [
+   "reconnaissance",
+   "Reconnaissance"
+  ],
+  [
+   "resource-development",
+   "Resource Development"
+  ],
+  [
+   "initial-access",
+   "Initial Access"
+  ],
+  [
+   "execution",
+   "Execution"
+  ],
+  [
+   "persistence",
+   "Persistence"
+  ],
+  [
+   "privilege-escalation",
+   "Privilege Escalation"
+  ],
+  [
+   "stealth",
+   "Stealth"
+  ],
+  [
+   "defense-impairment",
+   "Defense Impairment"
+  ],
+  [
+   "credential-access",
+   "Credential Access"
+  ],
+  [
+   "discovery",
+   "Discovery"
+  ],
+  [
+   "lateral-movement",
+   "Lateral Movement"
+  ],
+  [
+   "collection",
+   "Collection"
+  ],
+  [
+   "command-and-control",
+   "Command and Control"
+  ],
+  [
+   "exfiltration",
+   "Exfiltration"
+  ],
+  [
+   "impact",
+   "Impact"
+  ]
+ ],
+ "summary": {
+  "versions": {
+   "attack": "20.1",
+   "capec": "3.9",
+   "kev_catalog": "2026.11.17",
+   "files": {
+    "enterprise-attack-20.1.json": {
+     "commit": "a8db2f52eb933c9c99060c123e088b3326d3a607",
+     "sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5"
+    },
+    "known_exploited_vulnerabilities.json": {
+     "commit": "2b7b13557a4f585212ef3c4725cd2d8f7281d61a",
+     "sha256": "11ee3c54a8c3f112047bb0088763acd8d2d3513259a8d08b89a327e8a2ce7dee"
+    },
+    "stix-capec.json": {
+     "commit": "e79c7c53d13c08cc21ba3ad77d4f8f49bf64ff07",
+     "sha256": "ee6244f48259c1963d0507535e1843d67ba08fe58b4dfe351c1b74f9e376fa69"
+    }
+   },
+   "cve_records": "CVE List V5, commit 7fb56d0f3ab370b54e627014b537f5fef7ac4588"
+  },
+  "cves": 22,
+  "strict_mapped": 4,
+  "strict_pct": 18.2,
+  "any_mapped": 22,
+  "any_pct": 100.0,
+  "with_cwe": 17,
+  "with_capec": 11,
+  "unmapped_strict": {
+   "CVE-2011-2523": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "CVE-2012-2122": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "CVE-2016-5195": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "CVE-2017-0144": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "CVE-2017-5638": "CWE-755 has no CAPEC entry in the pinned CAPEC data",
+   "CVE-2018-15473": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "CVE-2018-7600": "CWE-20 skipped: generic class-level weakness (51 CAPEC entries)",
+   "CVE-2019-0708": "CWE-416 has no CAPEC entry in the pinned CAPEC data",
+   "CVE-2019-11510": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "CVE-2020-1472": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "CVE-2021-26855": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "CVE-2021-3156": "CWE-193 has no CAPEC entry in the pinned CAPEC data",
+   "CVE-2021-34527": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+   "CVE-2021-4034": "CWE-787 has no CAPEC entry in the pinned CAPEC data",
+   "CVE-2021-41773": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "CVE-2021-43798": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "CVE-2022-0847": "CAPEC entries found but none carries an ATT&CK cross-reference",
+   "CVE-2022-26134": "CWE-917 has no CAPEC entry in the pinned CAPEC data"
+  },
+  "kev_listed": 19,
+  "vector_source": {
+   "imputed-from-description": 2,
+   "ADP": 14,
+   "CNA": 6
+  },
+  "overrides": {
+   "CVE-2011-2523": [
+    "no CVSS v3 in the CVE record: vector imputed from the description (flagged)"
+   ],
+   "CVE-2012-2122": [
+    "no CVSS v3 in the CVE record: vector imputed from the description (flagged)"
+   ],
+   "CVE-2019-11510": [
+    "only CVSS 3.0 available (CNA:mitre)",
+    "text states 'unauthenticated': PR L -> N",
+    "vector impact C:H/I:H: modelled as code execution / credential theft giving service-account access"
+   ],
+   "CVE-2020-1472": [
+    "vector says AV:L but the vulnerable service listens on port 445: treated as network-reachable",
+    "text states 'unauthenticated': PR L -> N",
+    "vector impact is C:H/I:N/A:N but text states privilege escalation: consequence = remote_privesc"
+   ],
+   "CVE-2021-41773": [
+    "vector impact is C:H/I:N/A:N but CVE/KEV text confirms code execution: consequence = rce"
+   ]
+  },
+  "non_cve": {
+   "MC1": {
+    "cwe": "CWE-798",
+    "capec": [
+     "CAPEC-191",
+     "CAPEC-70"
+    ],
+    "strict_techniques": [
+     "T1078.001",
+     "T1552.001"
+    ],
+    "direct_techniques": [
+     "T1078.001"
+    ]
+   },
+   "MC2": {
+    "cwe": "CWE-307",
+    "capec": [
+     "CAPEC-49",
+     "CAPEC-560",
+     "CAPEC-565",
+     "CAPEC-600",
+     "CAPEC-652"
+    ],
+    "strict_techniques": [
+     "T1078",
+     "T1110.001",
+     "T1110.003",
+     "T1110.004",
+     "T1558"
+    ],
+    "direct_techniques": [
+     "T1110.001"
+    ]
+   },
+   "T1": {
+    "cwe": "CWE-522",
+    "capec": [
+     "CAPEC-474",
+     "CAPEC-509",
+     "CAPEC-551",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-560",
+     "CAPEC-561",
+     "CAPEC-600",
+     "CAPEC-644",
+     "CAPEC-645",
+     "CAPEC-652"
+    ],
+    "strict_techniques": [
+     "T1021",
+     "T1021.002",
+     "T1078",
+     "T1110.004",
+     "T1114.002",
+     "T1133",
+     "T1543",
+     "T1550.002",
+     "T1550.003",
+     "T1552.004",
+     "T1558",
+     "T1558.003"
+    ],
+    "direct_techniques": [
+     "T1552.004",
+     "T1021.004"
+    ]
+   },
+   "T2": {
+    "cwe": "CWE-522",
+    "capec": [
+     "CAPEC-474",
+     "CAPEC-509",
+     "CAPEC-551",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-560",
+     "CAPEC-561",
+     "CAPEC-600",
+     "CAPEC-644",
+     "CAPEC-645",
+     "CAPEC-652"
+    ],
+    "strict_techniques": [
+     "T1021",
+     "T1021.002",
+     "T1078",
+     "T1110.004",
+     "T1114.002",
+     "T1133",
+     "T1543",
+     "T1550.002",
+     "T1550.003",
+     "T1552.004",
+     "T1558",
+     "T1558.003"
+    ],
+    "direct_techniques": [
+     "T1552.004",
+     "T1021.004"
+    ]
+   },
+   "T3": {
+    "cwe": "CWE-522",
+    "capec": [
+     "CAPEC-474",
+     "CAPEC-509",
+     "CAPEC-551",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-560",
+     "CAPEC-561",
+     "CAPEC-600",
+     "CAPEC-644",
+     "CAPEC-645",
+     "CAPEC-652"
+    ],
+    "strict_techniques": [
+     "T1021",
+     "T1021.002",
+     "T1078",
+     "T1110.004",
+     "T1114.002",
+     "T1133",
+     "T1543",
+     "T1550.002",
+     "T1550.003",
+     "T1552.004",
+     "T1558",
+     "T1558.003"
+    ],
+    "direct_techniques": [
+     "T1552.001",
+     "T1078"
+    ]
+   },
+   "T4": {
+    "cwe": "CWE-522",
+    "capec": [
+     "CAPEC-474",
+     "CAPEC-509",
+     "CAPEC-551",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-560",
+     "CAPEC-561",
+     "CAPEC-600",
+     "CAPEC-644",
+     "CAPEC-645",
+     "CAPEC-652"
+    ],
+    "strict_techniques": [
+     "T1021",
+     "T1021.002",
+     "T1078",
+     "T1110.004",
+     "T1114.002",
+     "T1133",
+     "T1543",
+     "T1550.002",
+     "T1550.003",
+     "T1552.004",
+     "T1558",
+     "T1558.003"
+    ],
+    "direct_techniques": [
+     "T1552.004",
+     "T1021.004"
+    ]
+   },
+   "T5": {
+    "cwe": "CWE-522",
+    "capec": [
+     "CAPEC-474",
+     "CAPEC-509",
+     "CAPEC-551",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-560",
+     "CAPEC-561",
+     "CAPEC-600",
+     "CAPEC-644",
+     "CAPEC-645",
+     "CAPEC-652"
+    ],
+    "strict_techniques": [
+     "T1021",
+     "T1021.002",
+     "T1078",
+     "T1110.004",
+     "T1114.002",
+     "T1133",
+     "T1543",
+     "T1550.002",
+     "T1550.003",
+     "T1552.004",
+     "T1558",
+     "T1558.003"
+    ],
+    "direct_techniques": [
+     "T1528"
+    ]
+   },
+   "T6": {
+    "cwe": "CWE-522",
+    "capec": [
+     "CAPEC-474",
+     "CAPEC-509",
+     "CAPEC-551",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-555",
+     "CAPEC-560",
+     "CAPEC-561",
+     "CAPEC-600",
+     "CAPEC-644",
+     "CAPEC-645",
+     "CAPEC-652"
+    ],
+    "strict_techniques": [
+     "T1021",
+     "T1021.002",
+     "T1078",
+     "T1110.004",
+     "T1114.002",
+     "T1133",
+     "T1543",
+     "T1550.002",
+     "T1550.003",
+     "T1552.004",
+     "T1558",
+     "T1558.003"
+    ],
+    "direct_techniques": [
+     "T1003",
+     "T1078.002"
+    ]
+   },
+   "T7": {
+    "cwe": "CWE-250",
+    "capec": [],
+    "strict_techniques": [],
+    "direct_techniques": [
+     "T1078.002",
+     "T1021.002"
+    ]
+   },
+   "T8": {
+    "cwe": "CWE-250",
+    "capec": [],
+    "strict_techniques": [],
+    "direct_techniques": [
+     "T1078.002",
+     "T1021.002"
+    ]
+   },
+   "T9": {
+    "cwe": "CWE-798",
+    "capec": [
+     "CAPEC-191",
+     "CAPEC-70"
+    ],
+    "strict_techniques": [
+     "T1078.001",
+     "T1552.001"
+    ],
+    "direct_techniques": [
+     "T1552.001"
+    ]
+   }
+  },
+  "heatmap": {
+   "dmz": {
+    "initial-access": 5
+   },
+   "corp-lan": {
+    "lateral-movement": 3,
+    "privilege-escalation": 4,
+    "stealth": 2,
+    "persistence": 2,
+    "initial-access": 2,
+    "credential-access": 1
+   },
+   "server-lan": {
+    "lateral-movement": 8,
+    "privilege-escalation": 4,
+    "initial-access": 4,
+    "credential-access": 3,
+    "stealth": 3,
+    "persistence": 3
+   },
+   "db-zone": {
+    "lateral-movement": 1,
+    "privilege-escalation": 2
+   },
+   "dev-lan": {
+    "lateral-movement": 2,
+    "privilege-escalation": 1,
+    "credential-access": 1
+   },
+   "mgmt": {
+    "reconnaissance": 1,
+    "credential-access": 4,
+    "lateral-movement": 2
+   }
+  },
+  "heatmap_strict": {
+   "dmz": {},
+   "corp-lan": {
+    "credential-access": 5,
+    "stealth": 2,
+    "persistence": 4,
+    "privilege-escalation": 3,
+    "initial-access": 3,
+    "lateral-movement": 4,
+    "collection": 1
+   },
+   "server-lan": {
+    "stealth": 9,
+    "impact": 1,
+    "credential-access": 9,
+    "persistence": 7,
+    "privilege-escalation": 5,
+    "lateral-movement": 8,
+    "collection": 2,
+    "initial-access": 5
+   },
+   "db-zone": {},
+   "dev-lan": {
+    "stealth": 4,
+    "credential-access": 4,
+    "persistence": 3,
+    "privilege-escalation": 2,
+    "lateral-movement": 4,
+    "collection": 1,
+    "initial-access": 2
+   },
+   "mgmt": {
+    "credential-access": 12,
+    "stealth": 3,
+    "persistence": 7,
+    "privilege-escalation": 5,
+    "initial-access": 5,
+    "lateral-movement": 8,
+    "collection": 2
+   }
+  }
+ }
+}

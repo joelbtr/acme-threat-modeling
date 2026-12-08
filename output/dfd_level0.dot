@@ -1,0 +1,26 @@
+
+digraph L0 {
+  rankdir=LR; compound=true; fontname="Helvetica"; nodesep=0.5; ranksep=0.9;
+  node [fontname="Helvetica", fontsize=11]; edge [fontname="Helvetica", fontsize=9];
+  subgraph cluster_inet { label="Trust boundary 0: Internet (untrusted)"; style="dashed,filled"; fillcolor="#f8d7da"; color="#b02a37";
+    cust [label="Customers", shape=box]; part [label="Partners", shape=box]; emp [label="Remote employees", shape=box];
+    att [label="Threat actors\n(S1 external attacker)", shape=box, style="filled", fillcolor="#f5b7b1"]; }
+  subgraph cluster_dmz { label="Trust boundary 1: DMZ (untrusted)"; style="dashed,filled"; fillcolor="#fff3cd"; color="#997404";
+    P1 [label="P1\nPublic services\n(web shop, mail, DNS,\nVPN, FTP, reverse proxy)", shape=circle, width=1.7]; }
+  subgraph cluster_int { label="Trust boundary 2: internal network (declared trusted, not verified)"; style="dashed,filled"; fillcolor="#eef3f8"; color="#41566b";
+    P2 [label="P2\nCorporate IT\n(endpoints, printer)", shape=circle, width=1.5];
+    P3 [label="P3\nBusiness applications\n(AD, files, wiki, app server)", shape=circle, width=1.7];
+    P4 [label="P4\nSoftware delivery\n(GitLab, CI, dev)", shape=circle, width=1.5];
+    P5 [label="P5\nAdministration\n& monitoring", shape=circle, width=1.4];
+    subgraph cluster_data { label="Trust boundary 3: data tier (db-zone)"; style="dashed,filled"; fillcolor="#e8daef"; color="#6f42c1";
+      D1 [label="D1 Customer data\n(PII, payment tokens)", shape=cylinder]; D2 [label="D2 Finance data\n(ledger, payroll)", shape=cylinder]; D3 [label="D3 HR data", shape=cylinder]; } }
+  cust -> P1 [label="orders (HTTPS)"]; part -> P1 [label="partner files (FTP)"]; emp -> P1 [label="VPN session"];
+  att -> P1 [label="attacks", color="#b02a37", style=dashed];
+  P1 -> P3 [label="order requests, directory auth"]; P1 -> D1 [label="direct DB access (rule R10)", color="#b02a37"];
+  P1 -> P2 [label="VPN pool access"];
+  P2 -> P3 [label="AD, files, intranet"]; P3 -> D1 [label="customer records"]; P3 -> D2 [label="invoices"];
+  P3 -> D1 [label="backups (SSH)", style=dotted]; P3 -> D3 [label="backups (SSH)", style=dotted];
+  P5 -> P3 [label="administration (SSH)"]; P5 -> D1 [label="administration"]; P5 -> P2 [label="administration"];
+  P5 -> P4 [label="administration"]; P2 -> P5 [label="SSH to jump host"]; P3 -> P5 [label="metrics"];
+  P4 -> P3 [label="source, CI"]; P4 -> P1 [label="HTTP tests"];
+}

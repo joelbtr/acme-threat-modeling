@@ -1,0 +1,82 @@
+{
+  "_doc": "Non-CVE weaknesses (misconfigurations and trust relations). CWE chosen by the analyst (reason given); CAPEC and ATT&CK follow from the pinned CAPEC data (strict chain) plus the listed direct ATT&CK techniques (alternative chain).",
+  "MC1": {
+    "label": "Default administrator credentials on printer web UI",
+    "cwe": "CWE-798",
+    "cwe_reason": "CWE-1392 (Use of Default Credentials) is the precise weakness but has no CAPEC cross-reference in the pinned CAPEC data; CWE-798 is the closest weakness with one (CAPEC-70).",
+    "attack_direct": [
+      "T1078.001"
+    ],
+    "capec_for_p": "CAPEC-70"
+  },
+  "MC2": {
+    "label": "SSH password authentication without lockout on jump host",
+    "cwe": "CWE-307",
+    "cwe_reason": "Improper Restriction of Excessive Authentication Attempts",
+    "attack_direct": [
+      "T1110.001"
+    ],
+    "capec_for_p": "CAPEC-49"
+  },
+  "ssh-key": {
+    "label": "SSH private key usable from source host",
+    "cwe": "CWE-522",
+    "cwe_reason": "Insufficiently Protected Credentials",
+    "attack_direct": [
+      "T1552.004",
+      "T1021.004"
+    ]
+  },
+  "backup-agent-credentials": {
+    "label": "Backup agent credentials",
+    "cwe": "CWE-522",
+    "cwe_reason": "Insufficiently Protected Credentials",
+    "attack_direct": [
+      "T1552.001",
+      "T1078"
+    ]
+  },
+  "ci-deploy-key": {
+    "label": "CI deploy key",
+    "cwe": "CWE-522",
+    "cwe_reason": "Insufficiently Protected Credentials",
+    "attack_direct": [
+      "T1552.004",
+      "T1021.004"
+    ]
+  },
+  "runner-token": {
+    "label": "CI runner registration/API token",
+    "cwe": "CWE-522",
+    "cwe_reason": "Insufficiently Protected Credentials",
+    "attack_direct": [
+      "T1528"
+    ]
+  },
+  "cached-domain-admin-credentials": {
+    "label": "Cached domain-admin credentials on workstation",
+    "cwe": "CWE-522",
+    "cwe_reason": "Insufficiently Protected Credentials",
+    "attack_direct": [
+      "T1003",
+      "T1078.002"
+    ]
+  },
+  "domain-admin": {
+    "label": "Domain-admin credentials accepted on target",
+    "cwe": "CWE-250",
+    "cwe_reason": "Execution with Unnecessary Privileges",
+    "attack_direct": [
+      "T1078.002",
+      "T1021.002"
+    ]
+  },
+  "db-credentials-in-config": {
+    "label": "Database credentials stored in application configuration",
+    "cwe": "CWE-798",
+    "cwe_reason": "Use of Hard-coded Credentials",
+    "attack_direct": [
+      "T1552.001"
+    ]
+  }
+}

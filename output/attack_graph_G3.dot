@@ -1,0 +1,50 @@
+digraph AG { rankdir=LR; fontname="Helvetica"; labelloc=t; label="G3 Read payroll and ledger: top-3 paths highlighted"; fontsize=14;
+node [fontname="Helvetica", fontsize=9, shape=box, style="rounded,filled", fillcolor="#ffffff"]; edge [fontname="Helvetica", fontsize=7, color="#bbbbbb", arrowsize=0.6];
+subgraph "cluster_dmz" { label="dmz"; style="dashed"; color="#999999"; fontsize=10;
+"H03_root" [label="H03 mail-gw\n[root]", fillcolor="#ffffff"];
+"H01_user" [label="H01 web-shop\n[user]", fillcolor="#ffffff"];
+"H04_root" [label="H04 vpn-gw\n[root]", fillcolor="#ffffff"];
+}
+subgraph "cluster_server-lan" { label="server-lan"; style="dashed"; color="#999999"; fontsize=10;
+"H17_user" [label="H17 app-server\n[user]", fillcolor="#ffffff"];
+"H13_root" [label="H13 dc01\n[root]", fillcolor="#ffffff"];
+"H15_user" [label="H15 wiki\n[user]", fillcolor="#ffffff"];
+"H18_user" [label="H18 backup\n[user]", fillcolor="#ffffff"];
+}
+subgraph "cluster_corp-lan" { label="corp-lan"; style="dashed"; color="#999999"; fontsize=10;
+"H07_user" [label="H07 ws-reception\n[user]", fillcolor="#ffffff"];
+"H10_user" [label="H10 ws-hr\n[user]", fillcolor="#ffffff"];
+"H08_user" [label="H08 ws-finance\n[user]", fillcolor="#ffffff"];
+"H10_root" [label="H10 ws-hr\n[root]", fillcolor="#ffffff"];
+}
+subgraph "cluster_db-zone" { label="db-zone"; style="dashed"; color="#999999"; fontsize=10;
+"H21_user" [label="H21 db-finance\n[user]", fillcolor="#f5b7b1"];
+}
+subgraph "cluster_mgmt" { label="mgmt"; style="dashed"; color="#999999"; fontsize=10;
+"H26_user" [label="H26 jump-host\n[user]", fillcolor="#ffffff"];
+}
+subgraph "cluster_internet" { label="internet"; style="dashed"; color="#999999"; fontsize=10;
+"INTERNET_none" [label="Internet", fillcolor="#ffffff"];
+}
+"H10_user" -> "H26_user" [color="#c0392b", penwidth=2.8, fontcolor="#c0392b", label="MC2 SSH password authentication enabled, n @H26:22"];
+"H26_user" -> "H18_user" [color="#c0392b", penwidth=2.8, fontcolor="#c0392b", label="T1 ssh-key H26->H18"];
+"H18_user" -> "H21_user" [color="#c0392b", penwidth=2.8, fontcolor="#c0392b", label="T3 backup-agent-credentials H18->H21"];
+"INTERNET_none" -> "H04_root" [color="#e67e22", penwidth=2.8, fontcolor="#e67e22", label="CVE-2019-11510 @H04:443"];
+"H04_root" -> "H08_user" [color="#e67e22", penwidth=2.8, fontcolor="#e67e22", label="CVE-2019-0708 @H08:3389"];
+"H08_user" -> "H26_user" [color="#e67e22", penwidth=2.8, fontcolor="#e67e22", label="MC2 SSH password authentication enabled, n @H26:22"];
+"INTERNET_none" -> "H03_root" [color="#1f77b4", penwidth=2.8, fontcolor="#1f77b4", label="CVE-2021-26855 @H03:443"];
+"H03_root" -> "H13_root" [color="#1f77b4", penwidth=2.8, fontcolor="#1f77b4", label="CVE-2020-1472 @H13:445"];
+"H13_root" -> "H08_user" [color="#1f77b4", penwidth=2.8, fontcolor="#1f77b4", label="CVE-2019-0708 @H08:3389"];
+"INTERNET_none" -> "H15_user" [];
+"H15_user" -> "H13_root" [];
+"INTERNET_none" -> "H01_user" [];
+"H01_user" -> "H17_user" [];
+"H17_user" -> "H13_root" [];
+"H04_root" -> "H07_user" [];
+"H07_user" -> "H26_user" [];
+"H04_root" -> "H10_root" [];
+"H10_root" -> "H26_user" [];
+"leg0" [label="#1 S2/G3 risk 4.86 MTAO 2.8 d", shape=plaintext, fontcolor="#c0392b", fontsize=11];
+"leg1" [label="#2 S1/G3 risk 4.85 MTAO 4.8 d", shape=plaintext, fontcolor="#e67e22", fontsize=11];
+"leg2" [label="#3 S1/G3 risk 4.83 MTAO 5.8 d", shape=plaintext, fontcolor="#1f77b4", fontsize=11];
+}

@@ -1,0 +1,67 @@
+digraph AG { rankdir=LR; fontname="Helvetica"; labelloc=t; label="Attack graph: paths on any goal, top-3 by risk highlighted"; fontsize=14;
+node [fontname="Helvetica", fontsize=9, shape=box, style="rounded,filled", fillcolor="#ffffff"]; edge [fontname="Helvetica", fontsize=7, color="#bbbbbb", arrowsize=0.6];
+subgraph "cluster_dmz" { label="dmz"; style="dashed"; color="#999999"; fontsize=10;
+"H03_root" [label="H03 mail-gw\n[root]", fillcolor="#ffffff"];
+"H01_user" [label="H01 web-shop\n[user]", fillcolor="#ffffff"];
+"H04_root" [label="H04 vpn-gw\n[root]", fillcolor="#ffffff"];
+}
+subgraph "cluster_server-lan" { label="server-lan"; style="dashed"; color="#999999"; fontsize=10;
+"H17_user" [label="H17 app-server\n[user]", fillcolor="#ffffff"];
+"H13_root" [label="H13 dc01\n[root]", fillcolor="#f5b7b1"];
+"H15_user" [label="H15 wiki\n[user]", fillcolor="#ffffff"];
+"H18_user" [label="H18 backup\n[user]", fillcolor="#ffffff"];
+}
+subgraph "cluster_corp-lan" { label="corp-lan"; style="dashed"; color="#999999"; fontsize=10;
+"H07_user" [label="H07 ws-reception\n[user]", fillcolor="#ffffff"];
+"H10_user" [label="H10 ws-hr\n[user]", fillcolor="#ffffff"];
+"H08_user" [label="H08 ws-finance\n[user]", fillcolor="#ffffff"];
+"H10_root" [label="H10 ws-hr\n[root]", fillcolor="#ffffff"];
+}
+subgraph "cluster_db-zone" { label="db-zone"; style="dashed"; color="#999999"; fontsize=10;
+"H21_user" [label="H21 db-finance\n[user]", fillcolor="#f5b7b1"];
+"H20_root" [label="H20 db-customers\n[root]", fillcolor="#f5b7b1"];
+"H20_user" [label="H20 db-customers\n[user]", fillcolor="#ffffff"];
+}
+subgraph "cluster_mgmt" { label="mgmt"; style="dashed"; color="#999999"; fontsize=10;
+"H26_user" [label="H26 jump-host\n[user]", fillcolor="#ffffff"];
+}
+subgraph "cluster_internet" { label="internet"; style="dashed"; color="#999999"; fontsize=10;
+"INTERNET_none" [label="Internet", fillcolor="#ffffff"];
+}
+"H10_user" -> "H13_root" [color="#c0392b", penwidth=2.8, fontcolor="#c0392b", label="CVE-2020-1472 @H13:445"];
+"INTERNET_none" -> "H03_root" [color="#e67e22", penwidth=2.8, fontcolor="#e67e22", label="CVE-2021-26855 @H03:443"];
+"H03_root" -> "H13_root" [color="#e67e22", penwidth=2.8, fontcolor="#e67e22", label="CVE-2020-1472 @H13:445"];
+"INTERNET_none" -> "H15_user" [color="#1f77b4", penwidth=2.8, fontcolor="#1f77b4", label="CVE-2022-26134 @H15:8090"];
+"H15_user" -> "H13_root" [color="#1f77b4", penwidth=2.8, fontcolor="#1f77b4", label="CVE-2020-1472 @H13:445"];
+"INTERNET_none" -> "H01_user" [];
+"H01_user" -> "H17_user" [];
+"H17_user" -> "H13_root" [];
+"INTERNET_none" -> "H04_root" [];
+"H04_root" -> "H08_user" [];
+"H08_user" -> "H13_root" [];
+"H04_root" -> "H07_user" [];
+"H07_user" -> "H13_root" [];
+"H04_root" -> "H10_root" [];
+"H10_root" -> "H13_root" [];
+"H10_user" -> "H26_user" [];
+"H26_user" -> "H18_user" [];
+"H18_user" -> "H21_user" [];
+"H08_user" -> "H26_user" [];
+"H13_root" -> "H08_user" [];
+"H10_user" -> "H17_user" [];
+"H17_user" -> "H20_user" [];
+"H20_user" -> "H20_root" [];
+"H15_user" -> "H17_user" [];
+"H13_root" -> "H17_user" [];
+"H08_user" -> "H17_user" [];
+"H07_user" -> "H26_user" [];
+"H10_root" -> "H26_user" [];
+"H07_user" -> "H17_user" [];
+"H10_root" -> "H17_user" [];
+"H01_user" -> "H20_user" [];
+"H10_user" -> "H01_user" [];
+"H26_user" -> "H20_user" [];
+"leg0" [label="#1 S2/G2 risk 10.00 MTAO 1.0 d", shape=plaintext, fontcolor="#c0392b", fontsize=11];
+"leg1" [label="#2 S1/G2 risk 10.00 MTAO 2.0 d", shape=plaintext, fontcolor="#e67e22", fontsize=11];
+"leg2" [label="#3 S1/G2 risk 10.00 MTAO 2.0 d", shape=plaintext, fontcolor="#1f77b4", fontsize=11];
+}

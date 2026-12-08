@@ -1,0 +1,30 @@
+{
+  "_doc": "Mapping rule ATT&CK tactic -> STRIDE categories (default) with technique-level refinements. Justification in the report (Task 3).",
+  "tactic": {
+    "reconnaissance": ["I"],
+    "resource-development": ["S"],
+    "initial-access": ["S", "E"],
+    "execution": ["T", "E"],
+    "persistence": ["T", "E"],
+    "privilege-escalation": ["E"],
+    "stealth": ["R", "T"],
+    "defense-impairment": ["R", "T"],
+    "credential-access": ["S", "I"],
+    "discovery": ["I"],
+    "lateral-movement": ["S", "E"],
+    "collection": ["I"],
+    "command-and-control": ["T", "I"],
+    "exfiltration": ["I"],
+    "impact": ["D", "T"]
+  },
+  "technique_override": {
+    "T1190": ["E", "T"],
+    "T1210": ["E"],
+    "T1068": ["E"],
+    "T1078": ["S"],
+    "T1110": ["S"],
+    "T1552": ["I"],
+    "T1021": ["S", "E"],
+    "T1195": ["T"]
+  }
+}

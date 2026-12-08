@@ -1,0 +1,18 @@
+[
+ {
+  "id": "A1",
+  "title": "Default firewall policy is deny"
+ },
+ {
+  "id": "A2",
+  "title": "Traffic inside a zone is not filtered (flat VLAN)"
+ },
+ {
+  "id": "A3",
+  "title": "Database and application hosts run an SSH daemon"
+ },
+ {
+  "id": "A4",
+  "title": "The reverse proxy H06 relays Internet requests to the intranet wiki H15"
+ }
+]

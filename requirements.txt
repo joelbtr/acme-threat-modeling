@@ -1,0 +1,4 @@
+networkx>=3.0
+numpy>=1.24
+matplotlib>=3.7
+# external tool: Graphviz 'dot' must be on PATH (apt install graphviz / brew install graphviz)

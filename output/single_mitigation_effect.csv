@@ -1,0 +1,19 @@
+id,name,type,cost,max_cvss_of_targets,risk_after,risk_reduction,simple_paths_surviving,simple_paths_total,exposure_reduction,reduction_per_10k_eur
+M01,Patch Apache httpd on H01,patch,4000,7.5,18.613,0.0,84442,115273,4,0.0
+M02,Patch Exchange on H03,patch,9000,9.1,18.613,0.0,88772,115273,6,0.0
+M03,Patch Pulse Secure on H04,patch,6000,9.9,18.613,0.0,47463,115273,8,0.0
+M04,"Retire vsftpd, move to SFTP on H05",patch,3000,,18.613,0.0,102008,115273,1,0.0
+M05,Patch Windows 7 workstations (upgrade to Windows 10),patch,25000,9.8,18.613,0.0,17320,115273,4,0.0
+M06,Patch Struts on H17,patch,5000,9.8,18.237,0.376,52340,115273,0,0.751
+M07,Patch Zerologon and enforce secure channel on H13,patch,3000,5.5,8.613,10.0,15273,115273,13,33.333
+M08,"Patch Linux local privilege escalations (polkit, sudo) fleet-wide",patch,8000,7.8,18.613,0.0,115244,115273,5,0.0
+M09,Upgrade MySQL and kernel on H20,patch,15000,7,14.86,3.753,88282,115273,5,2.502
+M10,"Block direct DMZ to DB flow (H01 to H20), route via application tier",block_flow,12000,,18.613,0.0,112946,115273,0,0.0
+M11,Segment corp-lan from server-lan (allow only AD and file services),block_flow,30000,,18.612,0.001,58852,115273,0,0.0
+M12,"Remove cached domain-admin credentials from H11 (tiered admin model, LAPS)",remove_trust,10000,,17.229,1.384,96704,115273,0,1.384
+M13,Restrict VPN pool: block H04 to corp-lan except required ports,block_flow,7000,,18.613,0.0,51700,115273,0,0.0
+M14,Deploy EDR on all servers (halves exploit success: x2 mean time to attack),scale_time,45000,,6.072,12.541,115273,115273,0,2.787
+M15,Patch Grafana and Confluence,patch,4000,9.8,18.613,0.0,65802,115273,2,0.0
+M16,Rotate default printer password,fix_misconfig,200,,18.613,0.0,64871,115273,1,0.0
+M17,Disable SSH password login and enable lockout on H26,fix_misconfig,500,,13.753,4.86,72499,115273,22,97.198
+M18,"Full network IDS (detection only, no effect on path feasibility)",detect_only,60000,,18.613,0.0,115273,115273,0,0.0

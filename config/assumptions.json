@@ -1,0 +1,32 @@
+[
+  {
+    "id": "A1",
+    "title": "Default firewall policy is deny",
+    "change": {"op": "set_network_field", "field": "default_policy", "value": "deny"},
+    "justification": "network.json lists only allow rules and never states what happens to traffic that matches no rule. Default-deny is the only reading under which the 28 explicit allow rules carry any meaning; with default-allow the rule set would be pointless.",
+    "evidence": "28 firewall rules, all with action=allow, none with action=deny"
+  },
+  {
+    "id": "A2",
+    "title": "Traffic inside a zone is not filtered (flat VLAN)",
+    "change": {"op": "set_network_field", "field": "intra_zone_policy", "value": "allow"},
+    "justification": "No rule has src_zone equal to dst_zone for corp-lan, dev-lan, db-zone, mgmt or dmz, and no micro-segmentation is described. Worst-case (defender-conservative) reading: any host can reach any declared service port of any host in its own zone. The one intra-zone rule (server-lan to H19:5044) is then redundant; it is kept and reported as a finding. A strict alternative is available with --intrazone deny to measure the sensitivity.",
+    "evidence": "only one intra-zone rule exists in the whole rule base"
+  },
+  {
+    "id": "A3",
+    "title": "Database and application hosts run an SSH daemon",
+    "change": {"op": "add_service", "hosts": ["H17", "H20", "H21", "H22"],
+               "service": {"name": "ssh", "product": "OpenSSH", "version": "unknown", "port": 22}},
+    "justification": "Flows F5-F7 (backup over SSH to H20/H21/H22), trust relations T2 (ssh-key to H20), T3 (backup-agent credentials to H21), T4 (CI deploy key to H17) and firewall rules H18 to db-zone:22 and mgmt to db-zone:22 all presuppose a listening sshd. The hosts declare none. The version is unknown, so no CVE is attached (no data); this is recorded as an uncertainty, not as proof of safety.",
+    "evidence": "loader warnings W-SVC-* for F5, F6, F7, T2, T3, T4"
+  },
+  {
+    "id": "A4",
+    "title": "The reverse proxy H06 relays Internet requests to the intranet wiki H15",
+    "change": {"op": "add_relay", "relay": {"id": "R1", "via": "H06", "from_zone": "internet",
+                                           "via_port": 80, "to_host": "H15", "to_port": 8090}},
+    "justification": "H06 has the role 'Reverse proxy for intranet apps', is reachable from the Internet on port 80, and the rule set allows H06 to H15:8090. A reverse proxy is by definition an application-layer relay, so a request sent to H06 reaches the Confluence service on H15. Without this assumption an L3/L4 reachability model would hide an Internet-reachable Confluence instance.",
+    "evidence": "role of H06; rules internet to H06:80 and H06 to H15:8090"
+  }
+]

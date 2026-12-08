@@ -1,0 +1,244 @@
+{
+ "uncatalogued_vulnerabilities": [
+  {
+   "host": "H10",
+   "cve": "CVE-2021-34527",
+   "cvss": 8.8,
+   "kev": true,
+   "still_reachable": true
+  },
+  {
+   "host": "H14",
+   "cve": "CVE-2017-7494",
+   "cvss": 9.8,
+   "kev": true,
+   "still_reachable": true
+  },
+  {
+   "host": "H16",
+   "cve": "CVE-2021-22205",
+   "cvss": 10,
+   "kev": true,
+   "still_reachable": true
+  },
+  {
+   "host": "H18",
+   "cve": "CVE-2022-0847",
+   "cvss": 7.8,
+   "kev": true,
+   "still_reachable": false
+  },
+  {
+   "host": "H19",
+   "cve": "CVE-2021-44228",
+   "cvss": 10,
+   "kev": true,
+   "still_reachable": true
+  },
+  {
+   "host": "H23",
+   "cve": "CVE-2022-22965",
+   "cvss": 9.8,
+   "kev": true,
+   "still_reachable": false
+  },
+  {
+   "host": "H24",
+   "cve": "CVE-2018-7600",
+   "cvss": 9.8,
+   "kev": true,
+   "still_reachable": false
+  },
+  {
+   "host": "H26",
+   "cve": "CVE-2018-15473",
+   "cvss": 5.9,
+   "kev": false,
+   "still_reachable": false
+  }
+ ],
+ "plan": [
+  "M01",
+  "M02",
+  "M03",
+  "M04",
+  "M05",
+  "M06",
+  "M07",
+  "M12",
+  "M15",
+  "M16",
+  "M17"
+ ],
+ "plan_cost": 69700,
+ "counts": {
+  "eliminated": 73,
+  "uncovered": 57
+ },
+ "uncovered_by_stride": {
+  "E": 5,
+  "S": 3,
+  "T": 8,
+  "I": 6,
+  "D": 11,
+  "R": 24
+ },
+ "uncovered_by_treatment": {
+  "reduce": 44,
+  "avoid": 3,
+  "transfer": 4,
+  "accept": 6
+ },
+ "hosts_still_compromisable": [
+  "H10",
+  "H14",
+  "H16",
+  "H19"
+ ],
+ "top_uncovered": [
+  {
+   "id": "TH-122",
+   "rank": 5,
+   "element": "R12 firewall rule corp-lan->server-lan ports [445, 389, 443, 8080, 8090]",
+   "stride": "E",
+   "severity": 10.0,
+   "security_goals": "SG3,SG2,SG4,SG1",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "reduce",
+   "rationale": "replace the zone-wide rule by host- and port-specific rules backed by a documented business flow"
+  },
+  {
+   "id": "TH-002",
+   "rank": 19,
+   "element": "ext-employee",
+   "stride": "S",
+   "severity": 8.0,
+   "security_goals": "SG5",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "reduce",
+   "rationale": "enforce multi-factor authentication on the VPN and key-based SFTP for partners; patching alone does not stop stolen credentials"
+  },
+  {
+   "id": "TH-039",
+   "rank": 22,
+   "element": "H16 gitlab",
+   "stride": "E",
+   "severity": 8.0,
+   "security_goals": "SG4",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "reduce",
+   "rationale": "no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it"
+  },
+  {
+   "id": "TH-040",
+   "rank": 23,
+   "element": "H16 gitlab",
+   "stride": "T",
+   "severity": 8.0,
+   "security_goals": "SG4",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "reduce",
+   "rationale": "no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it"
+  },
+  {
+   "id": "TH-072",
+   "rank": 28,
+   "element": "DS-H16 (source-code, deploy-keys)",
+   "stride": "I",
+   "severity": 8.0,
+   "security_goals": "SG4",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "reduce",
+   "rationale": "no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it"
+  },
+  {
+   "id": "TH-073",
+   "rank": 38,
+   "element": "DS-H16 (source-code, deploy-keys)",
+   "stride": "T",
+   "severity": 7.2,
+   "security_goals": "SG4",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "reduce",
+   "rationale": "no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it"
+  },
+  {
+   "id": "TH-074",
+   "rank": 42,
+   "element": "DS-H16 (source-code, deploy-keys)",
+   "stride": "D",
+   "severity": 6.4,
+   "security_goals": "SG4",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "reduce",
+   "rationale": "keep an offline/immutable copy of the backups and test restores; transfer the residual ransomware cost with cyber insurance"
+  },
+  {
+   "id": "TH-034",
+   "rank": 46,
+   "element": "H14 fileserver",
+   "stride": "E",
+   "severity": 6.0,
+   "security_goals": "SG2",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "avoid",
+   "rationale": "Ubuntu 16.04 is end-of-life: retire or replace H14 instead of patching around it"
+  },
+  {
+   "id": "TH-035",
+   "rank": 47,
+   "element": "H14 fileserver",
+   "stride": "S",
+   "severity": 6.0,
+   "security_goals": "SG2",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "avoid",
+   "rationale": "Ubuntu 16.04 is end-of-life: retire or replace H14 instead of patching around it"
+  },
+  {
+   "id": "TH-036",
+   "rank": 48,
+   "element": "H14 fileserver",
+   "stride": "T",
+   "severity": 6.0,
+   "security_goals": "SG2",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "avoid",
+   "rationale": "Ubuntu 16.04 is end-of-life: retire or replace H14 instead of patching around it"
+  },
+  {
+   "id": "TH-045",
+   "rank": 49,
+   "element": "H19 log-server",
+   "stride": "E",
+   "severity": 6.0,
+   "security_goals": "SG7",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "reduce",
+   "rationale": "no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it"
+  },
+  {
+   "id": "TH-081",
+   "rank": 51,
+   "element": "DS-H19 (audit-logs)",
+   "stride": "I",
+   "severity": 6.0,
+   "security_goals": "SG7",
+   "status": "uncovered",
+   "why": "",
+   "treatment": "reduce",
+   "rationale": "no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it"
+  }
+ ]
+}

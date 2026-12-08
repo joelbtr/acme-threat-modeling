@@ -1,0 +1,7 @@
+scenario,method,budget_eur,spent_eur,mitigations,risk_G1,risk_G2,risk_G3,total_risk,exposure,chordless_paths,simple_paths_depth8
+baseline,none,0,0,,3.7529,10.0,4.8599,18.6128,91,40,115273
+30% budget,greedy,74010,59700,M01 M02 M03 M04 M06 M07 M09 M12 M15 M16 M17,0.0,0.0,0.0,0.0,20,0,0
+30% budget,exact,74010,69700,M01 M02 M03 M04 M05 M06 M07 M12 M15 M16 M17,0.0,0.0,0.0,0.0,16,0,0
+60% budget,greedy,148020,84700,M01 M02 M03 M04 M05 M06 M07 M09 M12 M15 M16 M17,0.0,0.0,0.0,0.0,16,0,0
+60% budget,exact,148020,69700,M01 M02 M03 M04 M05 M06 M07 M12 M15 M16 M17,0.0,0.0,0.0,0.0,16,0,0
+all,all 18 mitigations,246700,246700,M01 M02 M03 M04 M05 M06 M07 M08 M09 M10 M11 M12 M13 M14 M15 M16 M17 M18,0.0,0.0,0.0,0.0,16,0,0

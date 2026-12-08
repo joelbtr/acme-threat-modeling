@@ -1,0 +1,20 @@
+Alternative chain (exploitation class / direct weakness techniques): reliable
+zone,reconnaissance,resource-development,initial-access,execution,persistence,privilege-escalation,stealth,defense-impairment,credential-access,discovery,lateral-movement,collection,command-and-control,exfiltration,impact
+dmz,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0
+corp-lan,0,0,2,0,2,4,2,0,1,0,3,0,0,0,0
+server-lan,0,0,4,0,3,4,3,0,3,0,8,0,0,0,0
+db-zone,0,0,0,0,0,2,0,0,0,0,1,0,0,0,0
+dev-lan,0,0,0,0,0,1,0,0,1,0,2,0,0,0,0
+mgmt,1,0,0,0,0,0,0,0,4,0,2,0,0,0,0
+TOTAL,1,0,11,0,5,11,5,0,9,0,16,0,0,0,0
+
+"Strict chain CVE>CWE>CAPEC>ATT&CK: sparse, semantically weak"
+zone,reconnaissance,resource-development,initial-access,execution,persistence,privilege-escalation,stealth,defense-impairment,credential-access,discovery,lateral-movement,collection,command-and-control,exfiltration,impact
+dmz,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+corp-lan,0,0,3,0,4,3,2,0,5,0,4,1,0,0,0
+server-lan,0,0,5,0,7,5,9,0,9,0,8,2,0,0,1
+db-zone,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dev-lan,0,0,2,0,3,2,4,0,4,0,4,1,0,0,0
+mgmt,0,0,5,0,7,5,3,0,12,0,8,2,0,0,0
+TOTAL,0,0,15,0,21,15,18,0,30,0,24,6,0,0,1
+

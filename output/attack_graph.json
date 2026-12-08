@@ -1,0 +1,7114 @@
+{
+ "edges": [
+  {
+   "src": [
+    "INTERNET",
+    "none"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0001"
+  },
+  {
+   "src": [
+    "H02",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0002"
+  },
+  {
+   "src": [
+    "H02",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0003"
+  },
+  {
+   "src": [
+    "H03",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0004"
+  },
+  {
+   "src": [
+    "H03",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0005"
+  },
+  {
+   "src": [
+    "H04",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0006"
+  },
+  {
+   "src": [
+    "H04",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0007"
+  },
+  {
+   "src": [
+    "H05",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0008"
+  },
+  {
+   "src": [
+    "H05",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0009"
+  },
+  {
+   "src": [
+    "H06",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0010"
+  },
+  {
+   "src": [
+    "H06",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0011"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0012"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0013"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0014"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0015"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0016"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0017"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0018"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0019"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0020"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0021"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0022"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H01",
+    "user"
+   ],
+   "kill": [
+    "M01"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-41773",
+   "target": "H01",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-41773 @H01:443",
+   "id": "E0023"
+  },
+  {
+   "src": [
+    "INTERNET",
+    "none"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0024"
+  },
+  {
+   "src": [
+    "H01",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0025"
+  },
+  {
+   "src": [
+    "H01",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0026"
+  },
+  {
+   "src": [
+    "H02",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0027"
+  },
+  {
+   "src": [
+    "H02",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0028"
+  },
+  {
+   "src": [
+    "H04",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0029"
+  },
+  {
+   "src": [
+    "H04",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0030"
+  },
+  {
+   "src": [
+    "H05",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0031"
+  },
+  {
+   "src": [
+    "H05",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0032"
+  },
+  {
+   "src": [
+    "H06",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0033"
+  },
+  {
+   "src": [
+    "H06",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0034"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0035"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0036"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0037"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0038"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0039"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0040"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0041"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0042"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0043"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0044"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0045"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H03",
+    "root"
+   ],
+   "kill": [
+    "M02"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-26855",
+   "target": "H03",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-26855 @H03:443",
+   "id": "E0046"
+  },
+  {
+   "src": [
+    "INTERNET",
+    "none"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0047"
+  },
+  {
+   "src": [
+    "H01",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0048"
+  },
+  {
+   "src": [
+    "H01",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0049"
+  },
+  {
+   "src": [
+    "H02",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0050"
+  },
+  {
+   "src": [
+    "H02",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0051"
+  },
+  {
+   "src": [
+    "H03",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0052"
+  },
+  {
+   "src": [
+    "H03",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0053"
+  },
+  {
+   "src": [
+    "H05",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0054"
+  },
+  {
+   "src": [
+    "H05",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0055"
+  },
+  {
+   "src": [
+    "H06",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0056"
+  },
+  {
+   "src": [
+    "H06",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0057"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0058"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0059"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0060"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0061"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0062"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0063"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0064"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0065"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0066"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0067"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0068"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H04",
+    "root"
+   ],
+   "kill": [
+    "M03"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-11510",
+   "target": "H04",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-11510 @H04:443",
+   "id": "E0069"
+  },
+  {
+   "src": [
+    "INTERNET",
+    "none"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0070"
+  },
+  {
+   "src": [
+    "H01",
+    "user"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0071"
+  },
+  {
+   "src": [
+    "H01",
+    "root"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0072"
+  },
+  {
+   "src": [
+    "H02",
+    "user"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0073"
+  },
+  {
+   "src": [
+    "H02",
+    "root"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0074"
+  },
+  {
+   "src": [
+    "H03",
+    "user"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0075"
+  },
+  {
+   "src": [
+    "H03",
+    "root"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0076"
+  },
+  {
+   "src": [
+    "H04",
+    "user"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0077"
+  },
+  {
+   "src": [
+    "H04",
+    "root"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0078"
+  },
+  {
+   "src": [
+    "H06",
+    "user"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0079"
+  },
+  {
+   "src": [
+    "H06",
+    "root"
+   ],
+   "dst": [
+    "H05",
+    "user"
+   ],
+   "kill": [
+    "M04"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2011-2523",
+   "target": "H05",
+   "port": 21,
+   "p": 1.0,
+   "t": 2.0,
+   "label": "CVE-2011-2523 @H05:21",
+   "id": "E0080"
+  },
+  {
+   "src": [
+    "H04",
+    "user"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05",
+    "M13"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0081"
+  },
+  {
+   "src": [
+    "H04",
+    "root"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05",
+    "M13"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0082"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0083"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0084"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0085"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0086"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0087"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0088"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0089"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0090"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0091"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0092"
+  },
+  {
+   "src": [
+    "H26",
+    "user"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0093"
+  },
+  {
+   "src": [
+    "H26",
+    "root"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0094"
+  },
+  {
+   "src": [
+    "H27",
+    "user"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0095"
+  },
+  {
+   "src": [
+    "H27",
+    "root"
+   ],
+   "dst": [
+    "H07",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-0144",
+   "target": "H07",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2017-0144 @H07:445",
+   "id": "E0096"
+  },
+  {
+   "src": [
+    "H04",
+    "user"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05",
+    "M13"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0097"
+  },
+  {
+   "src": [
+    "H04",
+    "root"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05",
+    "M13"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0098"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0099"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0100"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0101"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0102"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0103"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0104"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0105"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0106"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0107"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0108"
+  },
+  {
+   "src": [
+    "H13",
+    "user"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0109"
+  },
+  {
+   "src": [
+    "H13",
+    "root"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0110"
+  },
+  {
+   "src": [
+    "H26",
+    "user"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0111"
+  },
+  {
+   "src": [
+    "H26",
+    "root"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0112"
+  },
+  {
+   "src": [
+    "H27",
+    "user"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0113"
+  },
+  {
+   "src": [
+    "H27",
+    "root"
+   ],
+   "dst": [
+    "H08",
+    "user"
+   ],
+   "kill": [
+    "M05"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2019-0708",
+   "target": "H08",
+   "port": 3389,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2019-0708 @H08:3389",
+   "id": "E0114"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H09",
+    "root"
+   ],
+   "kill": [
+    "M08"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-4034",
+   "target": "H09",
+   "port": 0,
+   "p": 0.729,
+   "t": 0.6859,
+   "label": "CVE-2021-4034 @H09 (local)",
+   "id": "E0115"
+  },
+  {
+   "src": [
+    "H04",
+    "user"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [
+    "M13"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0116"
+  },
+  {
+   "src": [
+    "H04",
+    "root"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [
+    "M13"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0117"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0118"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0119"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0120"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0121"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0122"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0123"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0124"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0125"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0126"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0127"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0128"
+  },
+  {
+   "src": [
+    "H26",
+    "user"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0129"
+  },
+  {
+   "src": [
+    "H26",
+    "root"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0130"
+  },
+  {
+   "src": [
+    "H27",
+    "user"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0131"
+  },
+  {
+   "src": [
+    "H27",
+    "root"
+   ],
+   "dst": [
+    "H10",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-34527",
+   "target": "H10",
+   "port": 445,
+   "p": 0.729,
+   "t": 1.3717,
+   "label": "CVE-2021-34527 @H10:445",
+   "id": "E0132"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H11",
+    "root"
+   ],
+   "kill": [
+    "M08"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-3156",
+   "target": "H11",
+   "port": 0,
+   "p": 0.729,
+   "t": 0.6859,
+   "label": "CVE-2021-3156 @H11 (local)",
+   "id": "E0133"
+  },
+  {
+   "src": [
+    "H03",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0134"
+  },
+  {
+   "src": [
+    "H03",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0135"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0136"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0137"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0138"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0139"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0140"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0141"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0142"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0143"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0144"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0145"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0146"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0147"
+  },
+  {
+   "src": [
+    "H14",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0148"
+  },
+  {
+   "src": [
+    "H14",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0149"
+  },
+  {
+   "src": [
+    "H15",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0150"
+  },
+  {
+   "src": [
+    "H15",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0151"
+  },
+  {
+   "src": [
+    "H16",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0152"
+  },
+  {
+   "src": [
+    "H16",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0153"
+  },
+  {
+   "src": [
+    "H17",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0154"
+  },
+  {
+   "src": [
+    "H17",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0155"
+  },
+  {
+   "src": [
+    "H18",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0156"
+  },
+  {
+   "src": [
+    "H18",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0157"
+  },
+  {
+   "src": [
+    "H19",
+    "user"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0158"
+  },
+  {
+   "src": [
+    "H19",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kill": [
+    "M07"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2020-1472",
+   "target": "H13",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2020-1472 @H13:445",
+   "id": "E0159"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0160"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0161"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0162"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0163"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0164"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0165"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0166"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0167"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0168"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0169"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0170"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0171"
+  },
+  {
+   "src": [
+    "H13",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0172"
+  },
+  {
+   "src": [
+    "H13",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0173"
+  },
+  {
+   "src": [
+    "H15",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0174"
+  },
+  {
+   "src": [
+    "H15",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0175"
+  },
+  {
+   "src": [
+    "H16",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0176"
+  },
+  {
+   "src": [
+    "H16",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0177"
+  },
+  {
+   "src": [
+    "H17",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0178"
+  },
+  {
+   "src": [
+    "H17",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0179"
+  },
+  {
+   "src": [
+    "H18",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0180"
+  },
+  {
+   "src": [
+    "H18",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0181"
+  },
+  {
+   "src": [
+    "H19",
+    "user"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0182"
+  },
+  {
+   "src": [
+    "H19",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2017-7494",
+   "target": "H14",
+   "port": 445,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-7494 @H14:445",
+   "id": "E0183"
+  },
+  {
+   "src": [
+    "INTERNET",
+    "none"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0184"
+  },
+  {
+   "src": [
+    "H06",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0185"
+  },
+  {
+   "src": [
+    "H06",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0186"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0187"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0188"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0189"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0190"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0191"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0192"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0193"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0194"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0195"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0196"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0197"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M11",
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0198"
+  },
+  {
+   "src": [
+    "H13",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0199"
+  },
+  {
+   "src": [
+    "H13",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0200"
+  },
+  {
+   "src": [
+    "H14",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0201"
+  },
+  {
+   "src": [
+    "H14",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0202"
+  },
+  {
+   "src": [
+    "H16",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0203"
+  },
+  {
+   "src": [
+    "H16",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0204"
+  },
+  {
+   "src": [
+    "H17",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0205"
+  },
+  {
+   "src": [
+    "H17",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0206"
+  },
+  {
+   "src": [
+    "H18",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0207"
+  },
+  {
+   "src": [
+    "H18",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0208"
+  },
+  {
+   "src": [
+    "H19",
+    "user"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0209"
+  },
+  {
+   "src": [
+    "H19",
+    "root"
+   ],
+   "dst": [
+    "H15",
+    "user"
+   ],
+   "kill": [
+    "M15"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2022-26134",
+   "target": "H15",
+   "port": 8090,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-26134 @H15:8090",
+   "id": "E0210"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0211"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0212"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0213"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0214"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0215"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0216"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0217"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0218"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0219"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0220"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0221"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0222"
+  },
+  {
+   "src": [
+    "H13",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0223"
+  },
+  {
+   "src": [
+    "H13",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0224"
+  },
+  {
+   "src": [
+    "H14",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0225"
+  },
+  {
+   "src": [
+    "H14",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0226"
+  },
+  {
+   "src": [
+    "H15",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0227"
+  },
+  {
+   "src": [
+    "H15",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0228"
+  },
+  {
+   "src": [
+    "H17",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0229"
+  },
+  {
+   "src": [
+    "H17",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0230"
+  },
+  {
+   "src": [
+    "H18",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0231"
+  },
+  {
+   "src": [
+    "H18",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0232"
+  },
+  {
+   "src": [
+    "H19",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0233"
+  },
+  {
+   "src": [
+    "H19",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0234"
+  },
+  {
+   "src": [
+    "H23",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0235"
+  },
+  {
+   "src": [
+    "H23",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0236"
+  },
+  {
+   "src": [
+    "H24",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0237"
+  },
+  {
+   "src": [
+    "H24",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0238"
+  },
+  {
+   "src": [
+    "H25",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0239"
+  },
+  {
+   "src": [
+    "H25",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0240"
+  },
+  {
+   "src": [
+    "H26",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0241"
+  },
+  {
+   "src": [
+    "H26",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0242"
+  },
+  {
+   "src": [
+    "H27",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0243"
+  },
+  {
+   "src": [
+    "H27",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-22205",
+   "target": "H16",
+   "port": 443,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-22205 @H16:443",
+   "id": "E0244"
+  },
+  {
+   "src": [
+    "H01",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0245"
+  },
+  {
+   "src": [
+    "H01",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0246"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0247"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0248"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0249"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0250"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0251"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0252"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0253"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0254"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0255"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0256"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0257"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06",
+    "M11"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0258"
+  },
+  {
+   "src": [
+    "H13",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0259"
+  },
+  {
+   "src": [
+    "H13",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0260"
+  },
+  {
+   "src": [
+    "H14",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0261"
+  },
+  {
+   "src": [
+    "H14",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0262"
+  },
+  {
+   "src": [
+    "H15",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0263"
+  },
+  {
+   "src": [
+    "H15",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0264"
+  },
+  {
+   "src": [
+    "H16",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0265"
+  },
+  {
+   "src": [
+    "H16",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0266"
+  },
+  {
+   "src": [
+    "H18",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0267"
+  },
+  {
+   "src": [
+    "H18",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0268"
+  },
+  {
+   "src": [
+    "H19",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0269"
+  },
+  {
+   "src": [
+    "H19",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kill": [
+    "M06"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2017-5638",
+   "target": "H17",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2017-5638 @H17:8080",
+   "id": "E0270"
+  },
+  {
+   "src": [
+    "H18",
+    "user"
+   ],
+   "dst": [
+    "H18",
+    "root"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2022-0847",
+   "target": "H18",
+   "port": 0,
+   "p": 0.729,
+   "t": 0.6859,
+   "label": "CVE-2022-0847 @H18 (local)",
+   "id": "E0271"
+  },
+  {
+   "src": [
+    "H13",
+    "user"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0272"
+  },
+  {
+   "src": [
+    "H13",
+    "root"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0273"
+  },
+  {
+   "src": [
+    "H14",
+    "user"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0274"
+  },
+  {
+   "src": [
+    "H14",
+    "root"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0275"
+  },
+  {
+   "src": [
+    "H15",
+    "user"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0276"
+  },
+  {
+   "src": [
+    "H15",
+    "root"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0277"
+  },
+  {
+   "src": [
+    "H16",
+    "user"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0278"
+  },
+  {
+   "src": [
+    "H16",
+    "root"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0279"
+  },
+  {
+   "src": [
+    "H17",
+    "user"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0280"
+  },
+  {
+   "src": [
+    "H17",
+    "root"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0281"
+  },
+  {
+   "src": [
+    "H18",
+    "user"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0282"
+  },
+  {
+   "src": [
+    "H18",
+    "root"
+   ],
+   "dst": [
+    "H19",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2021-44228",
+   "target": "H19",
+   "port": 5044,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2021-44228 @H19:5044",
+   "id": "E0283"
+  },
+  {
+   "src": [
+    "H01",
+    "user"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09",
+    "M10"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0284"
+  },
+  {
+   "src": [
+    "H01",
+    "root"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09",
+    "M10"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0285"
+  },
+  {
+   "src": [
+    "H17",
+    "user"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0286"
+  },
+  {
+   "src": [
+    "H17",
+    "root"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0287"
+  },
+  {
+   "src": [
+    "H21",
+    "user"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0288"
+  },
+  {
+   "src": [
+    "H21",
+    "root"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0289"
+  },
+  {
+   "src": [
+    "H22",
+    "user"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0290"
+  },
+  {
+   "src": [
+    "H22",
+    "root"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0291"
+  },
+  {
+   "src": [
+    "H26",
+    "user"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0292"
+  },
+  {
+   "src": [
+    "H26",
+    "root"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0293"
+  },
+  {
+   "src": [
+    "H27",
+    "user"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0294"
+  },
+  {
+   "src": [
+    "H27",
+    "root"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2012-2122",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.571,
+   "t": 3.5026,
+   "label": "CVE-2012-2122 @H20:3306",
+   "id": "E0295"
+  },
+  {
+   "src": [
+    "H20",
+    "user"
+   ],
+   "dst": [
+    "H20",
+    "root"
+   ],
+   "kill": [
+    "M09"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2016-5195",
+   "target": "H20",
+   "port": 0,
+   "p": 0.417,
+   "t": 1.199,
+   "label": "CVE-2016-5195 @H20 (local)",
+   "id": "E0296"
+  },
+  {
+   "src": [
+    "H21",
+    "user"
+   ],
+   "dst": [
+    "H21",
+    "root"
+   ],
+   "kill": [
+    "M08"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-4034",
+   "target": "H21",
+   "port": 0,
+   "p": 0.729,
+   "t": 0.6859,
+   "label": "CVE-2021-4034 @H21 (local)",
+   "id": "E0297"
+  },
+  {
+   "src": [
+    "H24",
+    "user"
+   ],
+   "dst": [
+    "H23",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2022-22965",
+   "target": "H23",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-22965 @H23:8080",
+   "id": "E0298"
+  },
+  {
+   "src": [
+    "H24",
+    "root"
+   ],
+   "dst": [
+    "H23",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2022-22965",
+   "target": "H23",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-22965 @H23:8080",
+   "id": "E0299"
+  },
+  {
+   "src": [
+    "H25",
+    "user"
+   ],
+   "dst": [
+    "H23",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2022-22965",
+   "target": "H23",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-22965 @H23:8080",
+   "id": "E0300"
+  },
+  {
+   "src": [
+    "H25",
+    "root"
+   ],
+   "dst": [
+    "H23",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2022-22965",
+   "target": "H23",
+   "port": 8080,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2022-22965 @H23:8080",
+   "id": "E0301"
+  },
+  {
+   "src": [
+    "H23",
+    "user"
+   ],
+   "dst": [
+    "H24",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2018-7600",
+   "target": "H24",
+   "port": 80,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2018-7600 @H24:80",
+   "id": "E0302"
+  },
+  {
+   "src": [
+    "H23",
+    "root"
+   ],
+   "dst": [
+    "H24",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2018-7600",
+   "target": "H24",
+   "port": 80,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2018-7600 @H24:80",
+   "id": "E0303"
+  },
+  {
+   "src": [
+    "H25",
+    "user"
+   ],
+   "dst": [
+    "H24",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2018-7600",
+   "target": "H24",
+   "port": 80,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2018-7600 @H24:80",
+   "id": "E0304"
+  },
+  {
+   "src": [
+    "H25",
+    "root"
+   ],
+   "dst": [
+    "H24",
+    "user"
+   ],
+   "kill": [],
+   "kind": "exploit",
+   "cve": "CVE-2018-7600",
+   "target": "H24",
+   "port": 80,
+   "p": 1.0,
+   "t": 1.0,
+   "label": "CVE-2018-7600 @H24:80",
+   "id": "E0305"
+  },
+  {
+   "src": [
+    "H25",
+    "user"
+   ],
+   "dst": [
+    "H25",
+    "root"
+   ],
+   "kill": [
+    "M08"
+   ],
+   "kind": "exploit",
+   "cve": "CVE-2021-3156",
+   "target": "H25",
+   "port": 0,
+   "p": 0.729,
+   "t": 0.6859,
+   "label": "CVE-2021-3156 @H25 (local)",
+   "id": "E0306"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0307"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0308"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0309"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0310"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0311"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0312"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0313"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0314"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0315"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H12",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC1",
+   "target": "H12",
+   "port": 80,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M16"
+   ],
+   "label": "MC1 Default administrator credentials on w @H12:80",
+   "id": "E0316"
+  },
+  {
+   "src": [
+    "H07",
+    "user"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0317"
+  },
+  {
+   "src": [
+    "H07",
+    "root"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0318"
+  },
+  {
+   "src": [
+    "H08",
+    "user"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0319"
+  },
+  {
+   "src": [
+    "H08",
+    "root"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0320"
+  },
+  {
+   "src": [
+    "H09",
+    "user"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0321"
+  },
+  {
+   "src": [
+    "H09",
+    "root"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0322"
+  },
+  {
+   "src": [
+    "H10",
+    "user"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0323"
+  },
+  {
+   "src": [
+    "H10",
+    "root"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0324"
+  },
+  {
+   "src": [
+    "H11",
+    "user"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0325"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0326"
+  },
+  {
+   "src": [
+    "H12",
+    "user"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0327"
+  },
+  {
+   "src": [
+    "H12",
+    "root"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0328"
+  },
+  {
+   "src": [
+    "H27",
+    "user"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0329"
+  },
+  {
+   "src": [
+    "H27",
+    "root"
+   ],
+   "dst": [
+    "H26",
+    "user"
+   ],
+   "kind": "misconfig",
+   "cve": null,
+   "mc": "MC2",
+   "target": "H26",
+   "port": 22,
+   "p": 0.6,
+   "t": 1.6667,
+   "kill": [
+    "M17"
+   ],
+   "label": "MC2 SSH password authentication enabled, n @H26:22",
+   "id": "E0330"
+  },
+  {
+   "src": [
+    "H26",
+    "user"
+   ],
+   "dst": [
+    "H18",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T1",
+   "target": "H18",
+   "port": 22,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [],
+   "label": "T1 ssh-key H26->H18",
+   "id": "E0331"
+  },
+  {
+   "src": [
+    "H26",
+    "root"
+   ],
+   "dst": [
+    "H18",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T1",
+   "target": "H18",
+   "port": 22,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [],
+   "label": "T1 ssh-key H26->H18",
+   "id": "E0332"
+  },
+  {
+   "src": [
+    "H26",
+    "user"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T2",
+   "target": "H20",
+   "port": 22,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [],
+   "label": "T2 ssh-key H26->H20",
+   "id": "E0333"
+  },
+  {
+   "src": [
+    "H26",
+    "root"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T2",
+   "target": "H20",
+   "port": 22,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [],
+   "label": "T2 ssh-key H26->H20",
+   "id": "E0334"
+  },
+  {
+   "src": [
+    "H18",
+    "user"
+   ],
+   "dst": [
+    "H21",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T3",
+   "target": "H21",
+   "port": 22,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [],
+   "label": "T3 backup-agent-credentials H18->H21",
+   "id": "E0335"
+  },
+  {
+   "src": [
+    "H18",
+    "root"
+   ],
+   "dst": [
+    "H21",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T3",
+   "target": "H21",
+   "port": 22,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [],
+   "label": "T3 backup-agent-credentials H18->H21",
+   "id": "E0336"
+  },
+  {
+   "src": [
+    "H16",
+    "user"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T4",
+   "target": "H17",
+   "port": 22,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [
+    "M12"
+   ],
+   "label": "T4 ci-deploy-key H16->H17",
+   "id": "E0337"
+  },
+  {
+   "src": [
+    "H16",
+    "root"
+   ],
+   "dst": [
+    "H17",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T4",
+   "target": "H17",
+   "port": 22,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [
+    "M12"
+   ],
+   "label": "T4 ci-deploy-key H16->H17",
+   "id": "E0338"
+  },
+  {
+   "src": [
+    "H25",
+    "user"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T5",
+   "target": "H16",
+   "port": 443,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [],
+   "label": "T5 runner-token H25->H16",
+   "id": "E0339"
+  },
+  {
+   "src": [
+    "H25",
+    "root"
+   ],
+   "dst": [
+    "H16",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T5",
+   "target": "H16",
+   "port": 443,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [],
+   "label": "T5 runner-token H25->H16",
+   "id": "E0340"
+  },
+  {
+   "src": [
+    "H11",
+    "root"
+   ],
+   "dst": [
+    "H13",
+    "root"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T6",
+   "target": "H13",
+   "port": 445,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [
+    "M12"
+   ],
+   "label": "T6 cached-domain-admin-credentials H11->H13",
+   "id": "E0341"
+  },
+  {
+   "src": [
+    "H13",
+    "root"
+   ],
+   "dst": [
+    "H14",
+    "root"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T7",
+   "target": "H14",
+   "port": 445,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [],
+   "label": "T7 domain-admin H13->H14",
+   "id": "E0342"
+  },
+  {
+   "src": [
+    "H17",
+    "user"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T9",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [
+    "M12"
+   ],
+   "label": "T9 db-credentials-in-config H17->H20",
+   "id": "E0343"
+  },
+  {
+   "src": [
+    "H17",
+    "root"
+   ],
+   "dst": [
+    "H20",
+    "user"
+   ],
+   "kind": "trust",
+   "cve": null,
+   "trust": "T9",
+   "target": "H20",
+   "port": 3306,
+   "p": 0.9,
+   "t": 0.5556,
+   "kill": [
+    "M12"
+   ],
+   "label": "T9 db-credentials-in-config H17->H20",
+   "id": "E0344"
+  }
+ ]
+}

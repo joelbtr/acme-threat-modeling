@@ -1,0 +1,200 @@
+{
+ "parameters": {
+  "_doc": "Parameters of the risk model. Every value is an explicit modelling choice documented in the report; change here and re-run AG/MITIGATE.",
+  "tau_days": {
+   "exploit_remote": 2.0,
+   "exploit_local": 1.0,
+   "trust_reuse": 0.5,
+   "misconfig": 1.0
+  },
+  "kev_time_factor": 0.5,
+  "p_trust": 0.9,
+  "capec_likelihood_to_p": {
+   "High": 0.9,
+   "Medium": 0.6,
+   "Low": 0.3
+  },
+  "window_days": 30,
+  "impact_scale": 10,
+  "max_path_steps": 8
+ },
+ "states": 55,
+ "edges": 344,
+ "per_scenario_goal": {
+  "S1/G1": {
+   "chordless_paths": 21,
+   "target_risk": 3.7517,
+   "enum_seconds": 0.0,
+   "all_simple_paths_depth_bounded": 5176,
+   "all_simple_truncated": false,
+   "all_simple_seconds": 0.1
+  },
+  "S1/G2": {
+   "chordless_paths": 6,
+   "target_risk": 10.0,
+   "enum_seconds": 0.0,
+   "all_simple_paths_depth_bounded": 20476,
+   "all_simple_truncated": false,
+   "all_simple_seconds": 0.04
+  },
+  "S1/G3": {
+   "chordless_paths": 6,
+   "target_risk": 4.8509,
+   "enum_seconds": 0.0,
+   "all_simple_paths_depth_bounded": 438,
+   "all_simple_truncated": false,
+   "all_simple_seconds": 0.09
+  },
+  "S2/G1": {
+   "chordless_paths": 5,
+   "target_risk": 3.7529,
+   "enum_seconds": 0.0,
+   "all_simple_paths_depth_bounded": 21815,
+   "all_simple_truncated": false,
+   "all_simple_seconds": 0.38
+  },
+  "S2/G2": {
+   "chordless_paths": 1,
+   "target_risk": 10.0,
+   "enum_seconds": 0.0,
+   "all_simple_paths_depth_bounded": 66199,
+   "all_simple_truncated": false,
+   "all_simple_seconds": 0.13
+  },
+  "S2/G3": {
+   "chordless_paths": 1,
+   "target_risk": 4.8599,
+   "enum_seconds": 0.0,
+   "all_simple_paths_depth_bounded": 1169,
+   "all_simple_truncated": false,
+   "all_simple_seconds": 0.37
+  }
+ },
+ "goal_target_risk": {
+  "G1": 3.7529,
+  "G2": 10.0,
+  "G3": 4.8599
+ },
+ "non_edge": [
+  {
+   "host": "H26",
+   "cve": "CVE-2018-15473",
+   "class": "enumeration",
+   "service": "ssh",
+   "port": 22,
+   "note": "no privilege gain; credential/intel enabler"
+  },
+  {
+   "host": "H27",
+   "cve": "CVE-2021-43798",
+   "class": "info_disclosure",
+   "service": "http",
+   "port": 3000,
+   "note": "no privilege gain; credential/intel enabler"
+  },
+  {
+   "host": "H26",
+   "cve": null,
+   "class": "dormant-trust",
+   "service": "T8",
+   "port": 22,
+   "note": "trust T8 has no firewall path"
+  }
+ ],
+ "overall_target_risk": 10.0,
+ "total_chordless_paths": 40,
+ "top10": [
+  {
+   "rank": 1,
+   "scenario": "S2",
+   "goal": "G2",
+   "risk": 10.0,
+   "mtao_days": 1.0,
+   "likelihood": 1.0,
+   "path": "H10(user) -[CVE-2020-1472 @H13:445]-> H13(root)"
+  },
+  {
+   "rank": 2,
+   "scenario": "S1",
+   "goal": "G2",
+   "risk": 10.0,
+   "mtao_days": 2.0,
+   "likelihood": 1.0,
+   "path": "INTERNET -[CVE-2021-26855 @H03:443]-> H03(root) -[CVE-2020-1472 @H13:445]-> H13(root)"
+  },
+  {
+   "rank": 3,
+   "scenario": "S1",
+   "goal": "G2",
+   "risk": 10.0,
+   "mtao_days": 2.0,
+   "likelihood": 1.0,
+   "path": "INTERNET -[CVE-2022-26134 @H15:8090]-> H15(user) -[CVE-2020-1472 @H13:445]-> H13(root)"
+  },
+  {
+   "rank": 4,
+   "scenario": "S1",
+   "goal": "G2",
+   "risk": 9.9995,
+   "mtao_days": 3.0,
+   "likelihood": 0.99995,
+   "path": "INTERNET -[CVE-2021-41773 @H01:443]-> H01(user) -[CVE-2017-5638 @H17:8080]-> H17(user) -[CVE-2020-1472 @H13:445]-> H13(root)"
+  },
+  {
+   "rank": 5,
+   "scenario": "S1",
+   "goal": "G2",
+   "risk": 9.9995,
+   "mtao_days": 3.0,
+   "likelihood": 0.99995,
+   "path": "INTERNET -[CVE-2019-11510 @H04:443]-> H04(root) -[CVE-2019-0708 @H08:3389]-> H08(user) -[CVE-2020-1472 @H13:445]-> H13(root)"
+  },
+  {
+   "rank": 6,
+   "scenario": "S1",
+   "goal": "G2",
+   "risk": 7.289,
+   "mtao_days": 3.372,
+   "likelihood": 0.7289,
+   "path": "INTERNET -[CVE-2019-11510 @H04:443]-> H04(root) -[CVE-2017-0144 @H07:445]-> H07(user) -[CVE-2020-1472 @H13:445]-> H13(root)"
+  },
+  {
+   "rank": 7,
+   "scenario": "S1",
+   "goal": "G2",
+   "risk": 7.289,
+   "mtao_days": 3.372,
+   "likelihood": 0.7289,
+   "path": "INTERNET -[CVE-2019-11510 @H04:443]-> H04(root) -[CVE-2021-34527 @H10:445]-> H10(root) -[CVE-2020-1472 @H13:445]-> H13(root)"
+  },
+  {
+   "rank": 8,
+   "scenario": "S2",
+   "goal": "G3",
+   "risk": 4.8599,
+   "mtao_days": 2.778,
+   "likelihood": 0.48599,
+   "path": "H10(user) -[MC2 SSH password authentication enabled, n @H26:22]-> H26(user) -[T1 ssh-key H26->H18]-> H18(user) -[T3 backup-agent-credentials H18->H21]-> H21(user)"
+  },
+  {
+   "rank": 9,
+   "scenario": "S1",
+   "goal": "G3",
+   "risk": 4.8509,
+   "mtao_days": 4.778,
+   "likelihood": 0.48509,
+   "path": "INTERNET -[CVE-2019-11510 @H04:443]-> H04(root) -[CVE-2019-0708 @H08:3389]-> H08(user) -[MC2 SSH password authentication enabled, n @H26:22]-> H26(user) -[T1 ssh-key H26->H18]-> H18(user) -[T3 backup-agent-credentials H18->H21]-> H21(user)"
+  },
+  {
+   "rank": 10,
+   "scenario": "S1",
+   "goal": "G3",
+   "risk": 4.833,
+   "mtao_days": 5.778,
+   "likelihood": 0.4833,
+   "path": "INTERNET -[CVE-2021-26855 @H03:443]-> H03(root) -[CVE-2020-1472 @H13:445]-> H13(root) -[CVE-2019-0708 @H08:3389]-> H08(user) -[MC2 SSH password authentication enabled, n @H26:22]-> H26(user) -[T1 ssh-key H26->H18]-> H18(user) -[T3 backup-agent-credentials H18->H21]-> H21(user)"
+  }
+ ],
+ "build_seconds": 0.004,
+ "enumeration_seconds": 0.001
+}

@@ -1,0 +1,131 @@
+id,rank,element,stride,severity,security_goals,status,why,treatment,rationale
+TH-032,1,H13 dc01,E,10.0,SG2,eliminated,H13 no longer reachable by S1/S2 under the plan,,
+TH-033,2,H13 dc01,T,10.0,SG2,eliminated,H13 no longer reachable by S1/S2 under the plan,,
+TH-069,3,"DS-H13 (ad-database, password-hashes)",I,10.0,SG2,eliminated,H13 no longer reachable by S1/S2 under the plan,,
+TH-118,4,"R08 firewall rule dmz->server-lan ports [389, 445]",E,10.0,"SG5,SG2",eliminated,rule no longer used by any reachable attack step,,
+TH-122,5,"R12 firewall rule corp-lan->server-lan ports [445, 389, 443, 8080, 8090]",E,10.0,"SG3,SG2,SG4,SG1",uncovered,,reduce,replace the zone-wide rule by host- and port-specific rules backed by a documented business flow
+TH-130,6,R28 firewall rule server-lan->corp-lan ports [3389],E,10.0,"SG3,SG2",eliminated,rule no longer used by any reachable attack step,,
+TH-046,7,H20 db-customers,E,9.0,SG1,eliminated,H20 no longer reachable by S1/S2 under the plan,,
+TH-047,8,H20 db-customers,E,9.0,SG1,eliminated,H20 no longer reachable by S1/S2 under the plan,,
+TH-048,9,H20 db-customers,S,9.0,"SG1,SG6",eliminated,H20 no longer reachable by S1/S2 under the plan,,
+TH-049,10,H20 db-customers,S,9.0,SG1,eliminated,H20 no longer reachable by S1/S2 under the plan,,
+TH-070,11,"DS-H13 (ad-database, password-hashes)",T,9.0,SG2,eliminated,H13 no longer reachable by S1/S2 under the plan,,
+TH-084,12,"DS-H20 (customer-pii, payment-tokens)",I,9.0,SG1,eliminated,H20 no longer reachable by S1/S2 under the plan,,
+TH-107,13,T2 H26->H20 (ssh-key),I,9.0,"SG6,SG1",eliminated,source host no longer reachable,,
+TH-111,14,T9 H17->H20 (db-credentials-in-config),I,9.0,SG1,eliminated,trust relation removed,,
+TH-120,15,R10 firewall rule dmz->db-zone ports [3306],E,9.0,"SG1,SG5",eliminated,rule no longer used by any reachable attack step,,
+TH-125,16,R16 firewall rule server-lan->db-zone ports [3306],E,9.0,SG1,eliminated,rule no longer used by any reachable attack step,,
+TH-128,17,"R25 firewall rule mgmt->db-zone ports [22, 5432, 3306]",E,9.0,"SG1,SG6",eliminated,rule no longer used by any reachable attack step,,
+TH-085,18,"DS-H20 (customer-pii, payment-tokens)",T,8.1,SG1,eliminated,H20 no longer reachable by S1/S2 under the plan,,
+TH-002,19,ext-employee,S,8.0,SG5,uncovered,,reduce,enforce multi-factor authentication on the VPN and key-based SFTP for partners; patching alone does not stop stolen credentials
+TH-006,20,H01 web-shop,E,8.0,"SG1,SG5",eliminated,H01 no longer reachable by S1/S2 under the plan,,
+TH-014,21,H04 vpn-gw,E,8.0,SG5,eliminated,H04 no longer reachable by S1/S2 under the plan,,
+TH-039,22,H16 gitlab,E,8.0,SG4,uncovered,,reduce,no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it
+TH-040,23,H16 gitlab,T,8.0,SG4,uncovered,,reduce,no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it
+TH-041,24,H17 app-server,E,8.0,SG1,eliminated,H17 no longer reachable by S1/S2 under the plan,,
+TH-042,25,H17 app-server,S,8.0,"SG1,SG4",eliminated,H17 no longer reachable by S1/S2 under the plan,,
+TH-066,26,DS-H04 (vpn-credentials),I,8.0,SG5,eliminated,H04 no longer reachable by S1/S2 under the plan,,
+TH-071,27,"DS-H13 (ad-database, password-hashes)",D,8.0,SG2,eliminated,H13 no longer reachable by S1/S2 under the plan,,
+TH-072,28,"DS-H16 (source-code, deploy-keys)",I,8.0,SG4,uncovered,,reduce,no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it
+TH-075,29,"DS-H17 (session-data, db-credentials)",I,8.0,SG1,eliminated,H17 no longer reachable by S1/S2 under the plan,,
+TH-109,30,T4 H16->H17 (ci-deploy-key),I,8.0,"SG4,SG1",eliminated,trust relation removed,,
+TH-112,31,"R01 firewall rule internet->dmz ports [80, 443]",E,8.0,"SG1,SG5",eliminated,rule no longer used by any reachable attack step,,
+TH-114,32,R03 firewall rule internet->dmz ports [443],E,8.0,SG5,eliminated,rule no longer used by any reachable attack step,,
+TH-117,33,R07 firewall rule dmz->server-lan ports [8080],E,8.0,"SG1,SG5",eliminated,rule no longer used by any reachable attack step,,
+TH-121,34,"R11 firewall rule dmz->corp-lan ports [445, 3389, 22]",E,8.0,"SG5,SG3",eliminated,rule no longer used by any reachable attack step,,
+TH-123,35,"R13 firewall rule corp-lan->dmz ports [80, 443]",E,8.0,"SG1,SG5,SG3",eliminated,rule no longer used by any reachable attack step,,
+TH-127,36,"R24 firewall rule mgmt->server-lan ports [22, 443]",E,8.0,"SG4,SG6",eliminated,rule no longer used by any reachable attack step,,
+TH-067,37,DS-H04 (vpn-credentials),T,7.2,SG5,eliminated,H04 no longer reachable by S1/S2 under the plan,,
+TH-073,38,"DS-H16 (source-code, deploy-keys)",T,7.2,SG4,uncovered,,reduce,no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it
+TH-076,39,"DS-H17 (session-data, db-credentials)",T,7.2,SG1,eliminated,H17 no longer reachable by S1/S2 under the plan,,
+TH-086,40,"DS-H20 (customer-pii, payment-tokens)",D,7.2,SG1,eliminated,H20 no longer reachable by S1/S2 under the plan,,
+TH-068,41,DS-H04 (vpn-credentials),D,6.4,SG5,eliminated,H04 no longer reachable by S1/S2 under the plan,,
+TH-074,42,"DS-H16 (source-code, deploy-keys)",D,6.4,SG4,uncovered,,reduce,keep an offline/immutable copy of the backups and test restores; transfer the residual ransomware cost with cyber insurance
+TH-077,43,"DS-H17 (session-data, db-credentials)",D,6.4,SG1,eliminated,H17 no longer reachable by S1/S2 under the plan,,
+TH-011,44,H03 mail-gw,E,6.0,SG5,eliminated,H03 no longer reachable by S1/S2 under the plan,,
+TH-024,45,H08 ws-finance,E,6.0,SG3,eliminated,H08 no longer reachable by S1/S2 under the plan,,
+TH-034,46,H14 fileserver,E,6.0,SG2,uncovered,,avoid,Ubuntu 16.04 is end-of-life: retire or replace H14 instead of patching around it
+TH-035,47,H14 fileserver,S,6.0,SG2,uncovered,,avoid,Ubuntu 16.04 is end-of-life: retire or replace H14 instead of patching around it
+TH-036,48,H14 fileserver,T,6.0,SG2,uncovered,,avoid,Ubuntu 16.04 is end-of-life: retire or replace H14 instead of patching around it
+TH-045,49,H19 log-server,E,6.0,SG7,uncovered,,reduce,no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it
+TH-064,50,DS-H03 (mailboxes),I,6.0,SG5,eliminated,H03 no longer reachable by S1/S2 under the plan,,
+TH-081,51,DS-H19 (audit-logs),I,6.0,SG7,uncovered,,reduce,no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it
+TH-083,52,DS-H19 (audit-logs),R,6.0,SG7,uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-110,53,T7 H13->H14 (domain-admin),I,6.0,SG2,eliminated,source host no longer reachable,,
+TH-113,54,"R02 firewall rule internet->dmz ports [25, 443]",E,6.0,SG5,eliminated,rule no longer used by any reachable attack step,,
+TH-124,55,R15 firewall rule corp-lan->mgmt ports [22],E,6.0,"SG3,SG6",eliminated,rule no longer used by any reachable attack step,,
+TH-129,56,"R26 firewall rule mgmt->corp-lan ports [22, 3389, 445]",E,6.0,"SG3,SG6",eliminated,rule no longer used by any reachable attack step,,
+TH-065,57,DS-H03 (mailboxes),T,5.4,SG5,eliminated,H03 no longer reachable by S1/S2 under the plan,,
+TH-082,58,DS-H19 (audit-logs),T,5.4,SG7,uncovered,,reduce,no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it
+TH-051,59,H21 db-finance,E,4.86,SG3,eliminated,H21 no longer reachable by S1/S2 under the plan,,
+TH-052,60,H21 db-finance,S,4.86,SG3,eliminated,H21 no longer reachable by S1/S2 under the plan,,
+TH-087,61,"DS-H21 (ledger, payroll)",I,4.86,SG3,eliminated,H21 no longer reachable by S1/S2 under the plan,,
+TH-108,62,T3 H18->H21 (backup-agent-credentials),I,4.86,SG3,eliminated,source host no longer reachable,,
+TH-126,63,R18 firewall rule server-lan->db-zone ports [22],E,4.86,SG3,eliminated,rule no longer used by any reachable attack step,,
+TH-058,64,H26 jump-host,S,4.8,SG6,eliminated,H26 no longer reachable by S1/S2 under the plan,,
+TH-059,65,H26 jump-host,I,4.8,SG6,eliminated,H26 no longer reachable by S1/S2 under the plan,,
+TH-060,66,H26 jump-host,T,4.8,SG6,eliminated,H26 no longer reachable by S1/S2 under the plan,,
+TH-090,67,DS-H26 (ssh-keys),I,4.8,SG6,eliminated,H26 no longer reachable by S1/S2 under the plan,,
+TH-096,68,F3 H17->H20,I,4.5,SG1,uncovered,,reduce,"wrap the flow in TLS (or replace by SFTP/HTTPS); configuration change, no new product"
+TH-097,69,F3 H17->H20,T,4.5,SG1,uncovered,,reduce,"wrap the flow in TLS (or replace by SFTP/HTTPS); configuration change, no new product"
+TH-098,70,F4 H17->H21,I,4.5,"SG1,SG3",uncovered,,reduce,"wrap the flow in TLS (or replace by SFTP/HTTPS); configuration change, no new product"
+TH-099,71,F4 H17->H21,T,4.5,"SG1,SG3",uncovered,,reduce,"wrap the flow in TLS (or replace by SFTP/HTTPS); configuration change, no new product"
+TH-027,72,H10 ws-hr,E,4.37,SG3,uncovered,,reduce,no catalogue mitigation targets this CVE/credential: extend the catalogue (patch or remove the secret) and budget it
+TH-088,73,"DS-H21 (ledger, payroll)",T,4.37,SG3,eliminated,H21 no longer reachable by S1/S2 under the plan,,
+TH-043,74,H18 backup,E,4.32,SG8,eliminated,H18 no longer reachable by S1/S2 under the plan,,
+TH-044,75,H18 backup,S,4.32,SG6,eliminated,H18 no longer reachable by S1/S2 under the plan,,
+TH-078,76,DS-H18 (db-backups),I,4.32,SG8,eliminated,H18 no longer reachable by S1/S2 under the plan,,
+TH-091,77,DS-H26 (ssh-keys),T,4.32,SG6,eliminated,H26 no longer reachable by S1/S2 under the plan,,
+TH-106,78,T1 H26->H18 (ssh-key),I,4.32,SG6,eliminated,source host no longer reachable,,
+TH-008,79,H01 web-shop,D,4.0,"SG1,SG5",uncovered,,transfer,"buy DDoS scrubbing / CDN for the shop and VPN, and cover residual downtime with cyber insurance"
+TH-016,80,H04 vpn-gw,D,4.0,SG5,uncovered,,transfer,"buy DDoS scrubbing / CDN for the shop and VPN, and cover residual downtime with cyber insurance"
+TH-037,81,H15 wiki,E,4.0,SG8,eliminated,H15 no longer reachable by S1/S2 under the plan,,
+TH-119,82,R09 firewall rule dmz->server-lan ports [8090],E,4.0,SG5,eliminated,rule no longer used by any reachable attack step,,
+TH-079,83,DS-H18 (db-backups),T,3.89,SG8,eliminated,H18 no longer reachable by S1/S2 under the plan,,
+TH-089,84,"DS-H21 (ledger, payroll)",D,3.89,SG3,eliminated,H21 no longer reachable by S1/S2 under the plan,,
+TH-092,85,DS-H26 (ssh-keys),D,3.84,SG6,eliminated,H26 no longer reachable by S1/S2 under the plan,,
+TH-094,86,F2 H01->H17,I,3.6,"SG1,SG5",uncovered,,reduce,"wrap the flow in TLS (or replace by SFTP/HTTPS); configuration change, no new product"
+TH-095,87,F2 H01->H17,T,3.6,"SG1,SG5",uncovered,,reduce,"wrap the flow in TLS (or replace by SFTP/HTTPS); configuration change, no new product"
+TH-050,88,H20 db-customers,R,3.5,"SG1,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-053,89,H21 db-finance,R,3.5,"SG3,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-080,90,DS-H18 (db-backups),D,3.46,SG8,eliminated,H18 no longer reachable by S1/S2 under the plan,,
+TH-001,91,ext-customer,R,3.2,"SG1,SG5",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-003,92,ext-employee,R,3.2,SG5,uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-093,93,F1 ext-customer->H01,D,3.2,"SG1,SG5",uncovered,,transfer,"buy DDoS scrubbing / CDN for the shop and VPN, and cover residual downtime with cyber insurance"
+TH-103,94,F9 ext-employee->H04,D,3.2,SG5,uncovered,,transfer,"buy DDoS scrubbing / CDN for the shop and VPN, and cover residual downtime with cyber insurance"
+TH-013,95,H03 mail-gw,D,3.0,SG5,uncovered,,accept,low criticality and cheap to restore; document the acceptance and review yearly
+TH-007,96,H01 web-shop,R,2.8,"SG1,SG5,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-015,97,H04 vpn-gw,R,2.8,"SG5,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-029,98,H11 ws-admin,R,2.8,"SG2,SG6,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-061,99,H26 jump-host,R,2.8,"SG6,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-104,100,F10 H19->H27,I,2.7,"SG7,SG6",uncovered,,reduce,"wrap the flow in TLS (or replace by SFTP/HTTPS); configuration change, no new product"
+TH-105,101,F10 H19->H27,T,2.7,"SG7,SG6",uncovered,,reduce,"wrap the flow in TLS (or replace by SFTP/HTTPS); configuration change, no new product"
+TH-012,102,H03 mail-gw,R,2.1,"SG5,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-025,103,H08 ws-finance,R,2.1,"SG3,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-028,104,H10 ws-hr,R,2.1,"SG3,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-054,105,H22 db-hr,R,2.1,"SG3,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-057,106,H25 ci-runner,R,2.1,"SG4,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-010,107,H02 dns,D,2.0,SG5,uncovered,,accept,low criticality and cheap to restore; document the acceptance and review yearly
+TH-017,108,H05 ftp-partners,E,2.0,SG8,eliminated,H05 no longer reachable by S1/S2 under the plan,,
+TH-021,109,H06 reverse-proxy,D,2.0,SG5,uncovered,,accept,low criticality and cheap to restore; document the acceptance and review yearly
+TH-038,110,H15 wiki,D,2.0,SG8,uncovered,,accept,low criticality and cheap to restore; document the acceptance and review yearly
+TH-115,111,R05 firewall rule internet->dmz ports [21],E,2.0,SG8,eliminated,rule no longer used by any reachable attack step,,
+TH-062,112,H27 monitoring,I,1.6,"SG6,SG7",eliminated,H27 no longer reachable by S1/S2 under the plan,,
+TH-022,113,H07 ws-reception,E,1.46,SG8,eliminated,H07 no longer reachable by S1/S2 under the plan,,
+TH-009,114,H02 dns,R,1.4,"SG5,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-020,115,H06 reverse-proxy,R,1.4,"SG5,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-055,116,H23 dev-ws1,R,1.4,"SG4,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-056,117,H24 test-cms,R,1.4,"SG4,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-063,118,H27 monitoring,R,1.4,"SG6,SG7",uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-004,119,ext-partner,S,1.2,SG8,uncovered,,reduce,enforce multi-factor authentication on the VPN and key-based SFTP for partners; patching alone does not stop stolen credentials
+TH-030,120,H12 printer-floor2,S,1.2,SG8,eliminated,H12 no longer reachable by S1/S2 under the plan,,
+TH-100,121,F8 ext-partner->H05,I,1.2,SG8,eliminated,M04 moves the partner exchange to SFTP,,
+TH-101,122,F8 ext-partner->H05,T,1.2,SG8,eliminated,M04 moves the partner exchange to SFTP,,
+TH-019,123,H05 ftp-partners,D,1.0,SG8,uncovered,,accept,low criticality and cheap to restore; document the acceptance and review yearly
+TH-005,124,ext-partner,R,0.8,SG8,uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-102,125,F8 ext-partner->H05,D,0.8,SG8,uncovered,,accept,low criticality and cheap to restore; document the acceptance and review yearly
+TH-018,126,H05 ftp-partners,R,0.7,SG7,uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-023,127,H07 ws-reception,R,0.7,SG7,uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-026,128,H09 ws-engineer,R,0.7,SG7,uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-031,129,H12 printer-floor2,R,0.7,SG7,uncovered,,reduce,extend log shipping to H19:5044 from every zone (or a SIEM) and make logs append-only; the IDS (M18) only detects
+TH-116,130,R06 firewall rule internet->dmz ports [80],E,0.0,SG5,eliminated,rule no longer used by any reachable attack step,,

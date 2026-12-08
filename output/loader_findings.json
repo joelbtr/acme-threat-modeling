@@ -1,0 +1,107 @@
+[
+ {
+  "id": "W-TRUST-T8",
+  "severity": "medium",
+  "text": "trust T8 (domain-admin, H13->H26:22) has no firewall path: dormant unless a rule is added"
+ },
+ {
+  "id": "W-RULE-11",
+  "severity": "high",
+  "text": "rule R11: untrusted zone 'dmz' (H04) may reach EVERY host of 'corp-lan' on ports [445, 3389, 22]"
+ },
+ {
+  "id": "W-RULE-12",
+  "severity": "low",
+  "text": "rule R12 corp-lan->server-lan ports [445, 389, 443, 8080, 8090] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-RULE-13",
+  "severity": "low",
+  "text": "rule R13 corp-lan->dmz ports [80, 443] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-RULE-14",
+  "severity": "low",
+  "text": "rule R14 corp-lan->internet ports [80, 443] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-RULE-15",
+  "severity": "medium",
+  "text": "rule R15 corp-lan->mgmt ports [22] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-RULE-19",
+  "severity": "low",
+  "text": "rule R19 is intra-zone and redundant when intra_zone_policy=allow"
+ },
+ {
+  "id": "W-RULE-22",
+  "severity": "low",
+  "text": "rule R22 dev-lan->dmz ports [80] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-RULE-23",
+  "severity": "low",
+  "text": "rule R23 dev-lan->internet ports [80, 443] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-RULE-24",
+  "severity": "low",
+  "text": "rule R24 mgmt->server-lan ports [22, 443] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-RULE-25",
+  "severity": "low",
+  "text": "rule R25 mgmt->db-zone ports [22, 5432, 3306] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-RULE-26",
+  "severity": "low",
+  "text": "rule R26 mgmt->corp-lan ports [22, 3389, 445] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-RULE-27",
+  "severity": "low",
+  "text": "rule R27 mgmt->dev-lan ports [22] is zone-to-zone (any host to any host)"
+ },
+ {
+  "id": "W-TRUSTZONE-H07",
+  "severity": "medium",
+  "text": "H07 (Windows 7) sits in trusted zone 'corp-lan' although the platform is end-of-life/unmanaged: 'trusted' is not justified"
+ },
+ {
+  "id": "W-TRUSTZONE-H08",
+  "severity": "medium",
+  "text": "H08 (Windows 7) sits in trusted zone 'corp-lan' although the platform is end-of-life/unmanaged: 'trusted' is not justified"
+ },
+ {
+  "id": "W-TRUSTZONE-H12",
+  "severity": "medium",
+  "text": "H12 (Embedded) sits in trusted zone 'corp-lan' although the platform is end-of-life/unmanaged: 'trusted' is not justified"
+ },
+ {
+  "id": "W-TRUSTZONE-H14",
+  "severity": "medium",
+  "text": "H14 (Ubuntu 16.04) sits in trusted zone 'server-lan' although the platform is end-of-life/unmanaged: 'trusted' is not justified"
+ },
+ {
+  "id": "W-TRUSTZONE-H17",
+  "severity": "medium",
+  "text": "H17 (Ubuntu 18.04) sits in trusted zone 'server-lan' although the platform is end-of-life/unmanaged: 'trusted' is not justified"
+ },
+ {
+  "id": "W-TRUSTZONE-H20",
+  "severity": "medium",
+  "text": "H20 (Ubuntu 14.04 (kernel 3.13)) sits in trusted zone 'db-zone' although the platform is end-of-life/unmanaged: 'trusted' is not justified"
+ },
+ {
+  "id": "W-TRUSTZONE-H24",
+  "severity": "medium",
+  "text": "H24 (Ubuntu 18.04) sits in trusted zone 'dev-lan' although the platform is end-of-life/unmanaged: 'trusted' is not justified"
+ },
+ {
+  "id": "W-TRUSTZONE-H26",
+  "severity": "medium",
+  "text": "H26 (Ubuntu 18.04) sits in trusted zone 'mgmt' although the platform is end-of-life/unmanaged: 'trusted' is not justified"
+ }
+]

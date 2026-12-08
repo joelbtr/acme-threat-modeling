@@ -1,0 +1,20 @@
+element,stride,evidence,reason
+H09 ws-engineer,E/T,CVE-2021-4034,host state is not reachable from S1 or S2 in the attack graph (no inbound path or credential)
+H11 ws-admin,E/T,CVE-2021-3156,host state is not reachable from S1 or S2 in the attack graph (no inbound path or credential)
+H23 dev-ws1,E/T,CVE-2022-22965,host state is not reachable from S1 or S2 in the attack graph (no inbound path or credential)
+H24 test-cms,E/T,CVE-2018-7600,host state is not reachable from S1 or S2 in the attack graph (no inbound path or credential)
+H25 ci-runner,E/T,CVE-2021-3156,host state is not reachable from S1 or S2 in the attack graph (no inbound path or credential)
+H27 monitoring,E/T,CVE-2021-43798,host state is not reachable from S1 or S2 in the attack graph (no inbound path or credential)
+DS-H11 (domain-admin-credentials-cached),I/T/D,domain-admin-credentials-cached,host state not reachable from S1 or S2 in the attack graph
+DS-H22 (hr-records),I/T/D,hr-records,host state not reachable from S1 or S2 in the attack graph
+DS-H25 (deploy-keys),I/T/D,deploy-keys,host state not reachable from S1 or S2 in the attack graph
+T5 H25->H16,I/S,runner-token,source state (H25 with the required privilege) is not reachable by S1 or S2
+T6 H11->H13,I/S,cached-domain-admin-credentials,source state (H11 with the required privilege) is not reachable by S1 or S2
+T8 H13->H26,I/S,domain-admin,no firewall path from source to target (dormant)
+R04,E,53,rule is undocumented but no modelled attack step uses it
+R14,E,80/443,rule is undocumented but no modelled attack step uses it
+R20,E,3000,rule is undocumented but no modelled attack step uses it
+R21,E,443/22,rule is undocumented but no modelled attack step uses it
+R22,E,80,rule is undocumented but no modelled attack step uses it
+R23,E,80/443,rule is undocumented but no modelled attack step uses it
+R27,E,22,rule is undocumented but no modelled attack step uses it

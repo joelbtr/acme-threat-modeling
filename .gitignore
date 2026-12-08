@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# large pinned downloads are fetched on demand (see data/cache/manifest.json for URL + SHA-256)
+data/cache/enterprise-attack-*.json
+data/cache/stix-capec.json
+data/cache/known_exploited_vulnerabilities.json

@@ -1,0 +1,12 @@
+{
+  "_doc": "Alternative chain: exploitation class -> ATT&CK technique. IDs are validated against the pinned ATT&CK bundle at run time; names and tactics are read from the bundle, never typed here.",
+  "rce_public": ["T1190"],
+  "rce_internal": ["T1210"],
+  "authbypass": ["T1210"],
+  "remote_privesc": ["T1210"],
+  "lpe": ["T1068"],
+  "info_disclosure": ["T1552.001"],
+  "info_disclosure_public": ["T1190"],
+  "enumeration": ["T1589"],
+  "backdoor_extra": ["T1195.002"]
+}

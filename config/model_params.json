@@ -1,0 +1,15 @@
+{
+  "_doc": "Parameters of the risk model. Every value is an explicit modelling choice documented in the report; change here and re-run AG/MITIGATE.",
+  "tau_days": {
+    "exploit_remote": 2.0,
+    "exploit_local": 1.0,
+    "trust_reuse": 0.5,
+    "misconfig": 1.0
+  },
+  "kev_time_factor": 0.5,
+  "p_trust": 0.9,
+  "capec_likelihood_to_p": {"High": 0.9, "Medium": 0.6, "Low": 0.3},
+  "window_days": 30,
+  "impact_scale": 10,
+  "max_path_steps": 8
+}

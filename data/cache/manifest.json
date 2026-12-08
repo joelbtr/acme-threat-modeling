@@ -1,0 +1,202 @@
+{
+ "CVE-2011-2523.json": {
+  "bytes": 5559,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:18Z",
+  "sha256": "659fec3a3b9f21811d6b504dda2ca45457003ce8a3081d970577004b5a7c0f18",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2011/2xxx/CVE-2011-2523.json"
+ },
+ "CVE-2012-2122.json": {
+  "bytes": 15044,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:18Z",
+  "sha256": "329dc5264c0a7f84d10d3b066294b87a7101db30e3fbede7c232750f3ca11c32",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2012/2xxx/CVE-2012-2122.json"
+ },
+ "CVE-2016-5195.json": {
+  "bytes": 131746,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:18Z",
+  "sha256": "d9ddcde05494d5d257c8148656fe9797e66e70ee8b2e470a04cb643c8763622b",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2016/5xxx/CVE-2016-5195.json"
+ },
+ "CVE-2017-0144.json": {
+  "bytes": 19516,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:19Z",
+  "sha256": "8c9670bfd259fbaf62d7a0a00a237b8017b177ab7e6789c763ba6017b09592a4",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2017/0xxx/CVE-2017-0144.json"
+ },
+ "CVE-2017-5638.json": {
+  "bytes": 39107,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:19Z",
+  "sha256": "f25a1ca5981008c1db825da2d06f06dbc986b690658878fb430243b26744a90c",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2017/5xxx/CVE-2017-5638.json"
+ },
+ "CVE-2017-7494.json": {
+  "bytes": 16083,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:19Z",
+  "sha256": "a6f70f0b266a1ee024bfbe45b7fdfa341b07a0dafa38039983e075745dbf4a73",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2017/7xxx/CVE-2017-7494.json"
+ },
+ "CVE-2018-15473.json": {
+  "bytes": 13721,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:19Z",
+  "sha256": "d1d8c53d5b4a5754c3e1389419f2cfd686e7c132b21204dd4eccf25fd4ee0d27",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2018/15xxx/CVE-2018-15473.json"
+ },
+ "CVE-2018-7600.json": {
+  "bytes": 25502,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:19Z",
+  "sha256": "79e24d23654b8261d5cf35985350b84b120c3d9e5924feceb7d8d7c66756caa9",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2018/7xxx/CVE-2018-7600.json"
+ },
+ "CVE-2019-0708.json": {
+  "bytes": 25259,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:19Z",
+  "sha256": "56629ade7699e94387ec01129bc187b05d26df14883fa63f0ab902c48d76b2be",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2019/0xxx/CVE-2019-0708.json"
+ },
+ "CVE-2019-11510.json": {
+  "bytes": 19130,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:20Z",
+  "sha256": "575c90e26bf73da271e18bc5f3e13adbbab1e800238765b114661f898a3a5b5f",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2019/11xxx/CVE-2019-11510.json"
+ },
+ "CVE-2020-1472.json": {
+  "bytes": 27889,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:20Z",
+  "sha256": "ae7495d80e1428dec021593bdda34cf09b5afdab80b63f24c1a51fff69bc8323",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2020/1xxx/CVE-2020-1472.json"
+ },
+ "CVE-2021-22205.json": {
+  "bytes": 14189,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:20Z",
+  "sha256": "50eb6b190df7e443d6ee49dd7cbc5661e7a570738cc24378ac4b7e37e01ada16",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2021/22xxx/CVE-2021-22205.json"
+ },
+ "CVE-2021-26855.json": {
+  "bytes": 31060,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:20Z",
+  "sha256": "9f7b69ce4611419410671775081b07b706ca0dc14160e6387052e93d784f8a5d",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2021/26xxx/CVE-2021-26855.json"
+ },
+ "CVE-2021-3156.json": {
+  "bytes": 24358,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:20Z",
+  "sha256": "e60a9d31942b816ae37b34acfb7db6b3297f620d3425d35ada952cbc44f0f048",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2021/3xxx/CVE-2021-3156.json"
+ },
+ "CVE-2021-34527.json": {
+  "bytes": 32287,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:20Z",
+  "sha256": "aa3d0daba3f061b7948aa047ffc9db81e571b0921067fdfdb31f737898b4aa7f",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2021/34xxx/CVE-2021-34527.json"
+ },
+ "CVE-2021-4034.json": {
+  "bytes": 10296,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:20Z",
+  "sha256": "323b8dd410e5d8114f03054670ec3ce49220e93dad3a5baf3cf0240c1e80365b",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2021/4xxx/CVE-2021-4034.json"
+ },
+ "CVE-2021-41773.json": {
+  "bytes": 47168,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:20Z",
+  "sha256": "a9a60191efcdd765a348d81baab551d1fa6a3f109316f849eaa50c4572901fb3",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2021/41xxx/CVE-2021-41773.json"
+ },
+ "CVE-2021-43798.json": {
+  "bytes": 18538,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:20Z",
+  "sha256": "ba4b2345322168cf667200ada54511a1841904b2ef1d89c4fa9cdaceb6b3bda4",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2021/43xxx/CVE-2021-43798.json"
+ },
+ "CVE-2021-44228.json": {
+  "bytes": 36667,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:21Z",
+  "sha256": "3339a1f92543f173c820b6037b6cbc4e008723d5ef545be9f073029e871e8d28",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2021/44xxx/CVE-2021-44228.json"
+ },
+ "CVE-2022-0847.json": {
+  "bytes": 9330,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:21Z",
+  "sha256": "4fe96f939bcdada877d33b8224c26adeb0d98b8b27ba035e6e05789f9b715df1",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2022/0xxx/CVE-2022-0847.json"
+ },
+ "CVE-2022-22965.json": {
+  "bytes": 15787,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:21Z",
+  "sha256": "d66ba26f927f30d47e6aac6af4d69a35897ed03b8b1e0b7d6ad3c2cd4ded2ec4",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2022/22xxx/CVE-2022-22965.json"
+ },
+ "CVE-2022-26134.json": {
+  "bytes": 29509,
+  "commit": "7fb56d0f3ab370b54e627014b537f5fef7ac4588",
+  "pin": "cvelistV5",
+  "retrieved_utc": "2026-11-18T23:07:21Z",
+  "sha256": "22bbabafc770afc0a5c35a3c7441781fd2f917c257addd22dd81f87a8f382d7f",
+  "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/7fb56d0f3ab370b54e627014b537f5fef7ac4588/cves/2022/26xxx/CVE-2022-26134.json"
+ },
+ "enterprise-attack-20.1.json": {
+  "bytes": 55277605,
+  "commit": "a8db2f52eb933c9c99060c123e088b3326d3a607",
+  "pin": "attack-stix-data",
+  "retrieved_utc": "2026-11-18T23:07:18Z",
+  "sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5",
+  "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/a8db2f52eb933c9c99060c123e088b3326d3a607/enterprise-attack/enterprise-attack-20.1.json"
+ },
+ "known_exploited_vulnerabilities.json": {
+  "bytes": 1856425,
+  "commit": "2b7b13557a4f585212ef3c4725cd2d8f7281d61a",
+  "pin": "kev-data",
+  "retrieved_utc": "2026-11-18T23:07:18Z",
+  "sha256": "11ee3c54a8c3f112047bb0088763acd8d2d3513259a8d08b89a327e8a2ce7dee",
+  "url": "https://raw.githubusercontent.com/cisagov/kev-data/2b7b13557a4f585212ef3c4725cd2d8f7281d61a/known_exploited_vulnerabilities.json"
+ },
+ "stix-capec.json": {
+  "bytes": 4480297,
+  "commit": "e79c7c53d13c08cc21ba3ad77d4f8f49bf64ff07",
+  "pin": "mitre-cti",
+  "retrieved_utc": "2026-11-18T23:07:18Z",
+  "sha256": "ee6244f48259c1963d0507535e1843d67ba08fe58b4dfe351c1b74f9e376fa69",
+  "url": "https://raw.githubusercontent.com/mitre/cti/e79c7c53d13c08cc21ba3ad77d4f8f49bf64ff07/capec/2.1/stix-capec.json"
+ }
+}

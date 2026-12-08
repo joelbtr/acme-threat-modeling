@@ -1,0 +1,153 @@
+source_id,hosts,source_kind,chain,cwe,capec,capec_name,technique,technique_name,tactics,stride,status
+CVE-2011-2523,H05,CVE,ALT:rce_public,,,,T1190,Exploit Public-Facing Application,initial-access,ET,mapped
+CVE-2011-2523,H05,CVE,ALT:rce_public,,,,T1195.002,Compromise Software Supply Chain,initial-access,T,mapped
+CVE-2011-2523,H05,CVE,STRICT,,,,,,,,"UNMAPPED: NO_CWE: the CVE record carries no CWE, so the first hop is empty"
+CVE-2012-2122,H20,CVE,ALT:authbypass,,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2012-2122,H20,CVE,STRICT,,,,,,,,"UNMAPPED: NO_CWE: the CVE record carries no CWE, so the first hop is empty"
+CVE-2016-5195,H20,CVE,ALT:lpe,CWE-362,,,T1068,Exploitation for Privilege Escalation,privilege-escalation,E,mapped
+CVE-2016-5195,H20,CVE,STRICT,CWE-362,,,,,,,UNMAPPED: CAPEC entries found but none carries an ATT&CK cross-reference
+CVE-2017-0144,H07,CVE,ALT:rce_internal,,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2017-0144,H07,CVE,STRICT,,,,,,,,"UNMAPPED: NO_CWE: the CVE record carries no CWE, so the first hop is empty"
+CVE-2017-5638,H17,CVE,ALT:rce_internal,CWE-755,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2017-5638,H17,CVE,STRICT,CWE-755,,,,,,,UNMAPPED: CWE-755 has no CAPEC entry in the pinned CAPEC data
+CVE-2017-7494,H14,CVE,STRICT,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.006,HTML Smuggling,stealth,RT,mapped
+CVE-2017-7494,H14,CVE,STRICT,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.009,Embedded Payloads,stealth,RT,mapped
+CVE-2017-7494,H14,CVE,STRICT,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1564.009,Resource Forking,stealth,RT,mapped
+CVE-2017-7494,H14,CVE,ALT:rce_internal,CWE-94,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2018-15473,H26,CVE,ALT:enumeration,CWE-362,,,T1589,Gather Victim Identity Information,reconnaissance,I,mapped
+CVE-2018-15473,H26,CVE,STRICT,CWE-362,,,,,,,UNMAPPED: CAPEC entries found but none carries an ATT&CK cross-reference
+CVE-2018-7600,H24,CVE,ALT:rce_internal,CWE-20,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2018-7600,H24,CVE,STRICT,CWE-20,,,,,,,UNMAPPED: CWE-20 skipped: generic class-level weakness (51 CAPEC entries)
+CVE-2019-0708,H08,CVE,ALT:rce_internal,CWE-416,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2019-0708,H08,CVE,STRICT,CWE-416,,,,,,,UNMAPPED: CWE-416 has no CAPEC entry in the pinned CAPEC data
+CVE-2019-11510,H04,CVE,ALT:rce_public,CWE-22,,,T1190,Exploit Public-Facing Application,initial-access,ET,mapped
+CVE-2019-11510,H04,CVE,STRICT,CWE-22,,,,,,,UNMAPPED: CAPEC entries found but none carries an ATT&CK cross-reference
+CVE-2020-1472,H13,CVE,ALT:remote_privesc,,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2020-1472,H13,CVE,STRICT,,,,,,,,"UNMAPPED: NO_CWE: the CVE record carries no CWE, so the first hop is empty"
+CVE-2021-22205,H16,CVE,STRICT,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.006,HTML Smuggling,stealth,RT,mapped
+CVE-2021-22205,H16,CVE,STRICT,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.009,Embedded Payloads,stealth,RT,mapped
+CVE-2021-22205,H16,CVE,STRICT,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1564.009,Resource Forking,stealth,RT,mapped
+CVE-2021-22205,H16,CVE,ALT:rce_internal,CWE-94,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2021-26855,H03,CVE,ALT:rce_public,CWE-918,,,T1190,Exploit Public-Facing Application,initial-access,ET,mapped
+CVE-2021-26855,H03,CVE,STRICT,CWE-918,,,,,,,UNMAPPED: CAPEC entries found but none carries an ATT&CK cross-reference
+CVE-2021-3156,"H11,H25",CVE,ALT:lpe,CWE-193,,,T1068,Exploitation for Privilege Escalation,privilege-escalation,E,mapped
+CVE-2021-3156,"H11,H25",CVE,STRICT,CWE-193,,,,,,,UNMAPPED: CWE-193 has no CAPEC entry in the pinned CAPEC data
+CVE-2021-34527,H10,CVE,ALT:rce_internal,,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2021-34527,H10,CVE,STRICT,,,,,,,,"UNMAPPED: NO_CWE: the CVE record carries no CWE, so the first hop is empty"
+CVE-2021-4034,"H09,H21",CVE,ALT:lpe,CWE-787,,,T1068,Exploitation for Privilege Escalation,privilege-escalation,E,mapped
+CVE-2021-4034,"H09,H21",CVE,STRICT,CWE-787,,,,,,,UNMAPPED: CWE-787 has no CAPEC entry in the pinned CAPEC data
+CVE-2021-41773,H01,CVE,ALT:rce_public,CWE-22,,,T1190,Exploit Public-Facing Application,initial-access,ET,mapped
+CVE-2021-41773,H01,CVE,STRICT,CWE-22,,,,,,,UNMAPPED: CAPEC entries found but none carries an ATT&CK cross-reference
+CVE-2021-43798,H27,CVE,ALT:info_disclosure,CWE-22,,,T1552.001,Credentials In Files,credential-access,I,mapped
+CVE-2021-43798,H27,CVE,STRICT,CWE-22,,,,,,,UNMAPPED: CAPEC entries found but none carries an ATT&CK cross-reference
+CVE-2021-44228,H19,CVE,STRICT,CWE-400,CAPEC-227,Sustained Client Engagement,T1499,Endpoint Denial of Service,impact,DT,mapped
+CVE-2021-44228,H19,CVE,ALT:rce_internal,CWE-502;CWE-400;CWE-20,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2022-0847,H18,CVE,ALT:lpe,CWE-665,,,T1068,Exploitation for Privilege Escalation,privilege-escalation,E,mapped
+CVE-2022-0847,H18,CVE,STRICT,CWE-665,,,,,,,UNMAPPED: CAPEC entries found but none carries an ATT&CK cross-reference
+CVE-2022-22965,H23,CVE,STRICT,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.006,HTML Smuggling,stealth,RT,mapped
+CVE-2022-22965,H23,CVE,STRICT,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1027.009,Embedded Payloads,stealth,RT,mapped
+CVE-2022-22965,H23,CVE,STRICT,CWE-94,CAPEC-35,Leverage Executable Code in Non-Executable Files,T1564.009,Resource Forking,stealth,RT,mapped
+CVE-2022-22965,H23,CVE,ALT:rce_internal,CWE-94,,,T1210,Exploitation of Remote Services,lateral-movement,E,mapped
+CVE-2022-26134,H15,CVE,ALT:rce_public,CWE-917,,,T1190,Exploit Public-Facing Application,initial-access,ET,mapped
+CVE-2022-26134,H15,CVE,STRICT,CWE-917,,,,,,,UNMAPPED: CWE-917 has no CAPEC entry in the pinned CAPEC data
+MC1,H12,MC,STRICT,CWE-798,CAPEC-191,Read Sensitive Constants Within an Executable,T1552.001,Credentials In Files,credential-access,I,mapped
+MC1,H12,MC,STRICT,CWE-798,CAPEC-70,Try Common or Default Usernames and Passwords,T1078.001,Default Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+MC1,H12,MC,ALT:direct,CWE-798,,,T1078.001,Default Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+MC2,H26,MC,STRICT,CWE-307,CAPEC-49,Password Brute Forcing,T1110.001,Password Guessing,credential-access,S,mapped
+MC2,H26,MC,STRICT,CWE-307,CAPEC-560,Use of Known Domain Credentials,T1078,Valid Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+MC2,H26,MC,STRICT,CWE-307,CAPEC-565,Password Spraying,T1110.003,Password Spraying,credential-access,S,mapped
+MC2,H26,MC,STRICT,CWE-307,CAPEC-600,Credential Stuffing,T1110.004,Credential Stuffing,credential-access,S,mapped
+MC2,H26,MC,STRICT,CWE-307,CAPEC-652,Use of Known Kerberos Credentials,T1558,Steal or Forge Kerberos Tickets,credential-access,SI,mapped
+MC2,H26,MC,ALT:direct,CWE-307,,,T1110.001,Password Guessing,credential-access,S,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-474,Signature Spoofing by Key Theft,T1552.004,Private Keys,credential-access,I,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-509,Kerberoasting,T1558.003,Kerberoasting,credential-access,SI,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-551,Modify Existing Service,T1543,Create or Modify System Process,persistence|privilege-escalation,TE,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1021,Remote Services,lateral-movement,SE,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1114.002,Remote Email Collection,collection,I,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1133,External Remote Services,persistence|initial-access,TES,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-560,Use of Known Domain Credentials,T1078,Valid Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-561,Windows Admin Shares with Stolen Credentials,T1021.002,SMB/Windows Admin Shares,lateral-movement,SE,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-600,Credential Stuffing,T1110.004,Credential Stuffing,credential-access,S,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-644,Use of Captured Hashes (Pass The Hash),T1550.002,Pass the Hash,lateral-movement,SE,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-645,Use of Captured Tickets (Pass The Ticket),T1550.003,Pass the Ticket,lateral-movement,SE,mapped
+T1,H26,TRUST,STRICT,CWE-522,CAPEC-652,Use of Known Kerberos Credentials,T1558,Steal or Forge Kerberos Tickets,credential-access,SI,mapped
+T1,H26,TRUST,ALT:direct,CWE-522,,,T1552.004,Private Keys,credential-access,I,mapped
+T1,H26,TRUST,ALT:direct,CWE-522,,,T1021.004,SSH,lateral-movement,SE,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-474,Signature Spoofing by Key Theft,T1552.004,Private Keys,credential-access,I,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-509,Kerberoasting,T1558.003,Kerberoasting,credential-access,SI,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-551,Modify Existing Service,T1543,Create or Modify System Process,persistence|privilege-escalation,TE,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1021,Remote Services,lateral-movement,SE,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1114.002,Remote Email Collection,collection,I,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1133,External Remote Services,persistence|initial-access,TES,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-560,Use of Known Domain Credentials,T1078,Valid Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-561,Windows Admin Shares with Stolen Credentials,T1021.002,SMB/Windows Admin Shares,lateral-movement,SE,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-600,Credential Stuffing,T1110.004,Credential Stuffing,credential-access,S,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-644,Use of Captured Hashes (Pass The Hash),T1550.002,Pass the Hash,lateral-movement,SE,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-645,Use of Captured Tickets (Pass The Ticket),T1550.003,Pass the Ticket,lateral-movement,SE,mapped
+T2,H26,TRUST,STRICT,CWE-522,CAPEC-652,Use of Known Kerberos Credentials,T1558,Steal or Forge Kerberos Tickets,credential-access,SI,mapped
+T2,H26,TRUST,ALT:direct,CWE-522,,,T1552.004,Private Keys,credential-access,I,mapped
+T2,H26,TRUST,ALT:direct,CWE-522,,,T1021.004,SSH,lateral-movement,SE,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-474,Signature Spoofing by Key Theft,T1552.004,Private Keys,credential-access,I,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-509,Kerberoasting,T1558.003,Kerberoasting,credential-access,SI,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-551,Modify Existing Service,T1543,Create or Modify System Process,persistence|privilege-escalation,TE,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1021,Remote Services,lateral-movement,SE,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1114.002,Remote Email Collection,collection,I,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1133,External Remote Services,persistence|initial-access,TES,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-560,Use of Known Domain Credentials,T1078,Valid Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-561,Windows Admin Shares with Stolen Credentials,T1021.002,SMB/Windows Admin Shares,lateral-movement,SE,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-600,Credential Stuffing,T1110.004,Credential Stuffing,credential-access,S,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-644,Use of Captured Hashes (Pass The Hash),T1550.002,Pass the Hash,lateral-movement,SE,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-645,Use of Captured Tickets (Pass The Ticket),T1550.003,Pass the Ticket,lateral-movement,SE,mapped
+T3,H18,TRUST,STRICT,CWE-522,CAPEC-652,Use of Known Kerberos Credentials,T1558,Steal or Forge Kerberos Tickets,credential-access,SI,mapped
+T3,H18,TRUST,ALT:direct,CWE-522,,,T1552.001,Credentials In Files,credential-access,I,mapped
+T3,H18,TRUST,ALT:direct,CWE-522,,,T1078,Valid Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-474,Signature Spoofing by Key Theft,T1552.004,Private Keys,credential-access,I,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-509,Kerberoasting,T1558.003,Kerberoasting,credential-access,SI,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-551,Modify Existing Service,T1543,Create or Modify System Process,persistence|privilege-escalation,TE,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1021,Remote Services,lateral-movement,SE,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1114.002,Remote Email Collection,collection,I,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1133,External Remote Services,persistence|initial-access,TES,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-560,Use of Known Domain Credentials,T1078,Valid Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-561,Windows Admin Shares with Stolen Credentials,T1021.002,SMB/Windows Admin Shares,lateral-movement,SE,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-600,Credential Stuffing,T1110.004,Credential Stuffing,credential-access,S,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-644,Use of Captured Hashes (Pass The Hash),T1550.002,Pass the Hash,lateral-movement,SE,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-645,Use of Captured Tickets (Pass The Ticket),T1550.003,Pass the Ticket,lateral-movement,SE,mapped
+T4,H16,TRUST,STRICT,CWE-522,CAPEC-652,Use of Known Kerberos Credentials,T1558,Steal or Forge Kerberos Tickets,credential-access,SI,mapped
+T4,H16,TRUST,ALT:direct,CWE-522,,,T1552.004,Private Keys,credential-access,I,mapped
+T4,H16,TRUST,ALT:direct,CWE-522,,,T1021.004,SSH,lateral-movement,SE,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-474,Signature Spoofing by Key Theft,T1552.004,Private Keys,credential-access,I,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-509,Kerberoasting,T1558.003,Kerberoasting,credential-access,SI,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-551,Modify Existing Service,T1543,Create or Modify System Process,persistence|privilege-escalation,TE,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1021,Remote Services,lateral-movement,SE,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1114.002,Remote Email Collection,collection,I,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1133,External Remote Services,persistence|initial-access,TES,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-560,Use of Known Domain Credentials,T1078,Valid Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-561,Windows Admin Shares with Stolen Credentials,T1021.002,SMB/Windows Admin Shares,lateral-movement,SE,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-600,Credential Stuffing,T1110.004,Credential Stuffing,credential-access,S,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-644,Use of Captured Hashes (Pass The Hash),T1550.002,Pass the Hash,lateral-movement,SE,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-645,Use of Captured Tickets (Pass The Ticket),T1550.003,Pass the Ticket,lateral-movement,SE,mapped
+T5,H25,TRUST,STRICT,CWE-522,CAPEC-652,Use of Known Kerberos Credentials,T1558,Steal or Forge Kerberos Tickets,credential-access,SI,mapped
+T5,H25,TRUST,ALT:direct,CWE-522,,,T1528,Steal Application Access Token,credential-access,SI,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-474,Signature Spoofing by Key Theft,T1552.004,Private Keys,credential-access,I,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-509,Kerberoasting,T1558.003,Kerberoasting,credential-access,SI,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-551,Modify Existing Service,T1543,Create or Modify System Process,persistence|privilege-escalation,TE,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1021,Remote Services,lateral-movement,SE,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1114.002,Remote Email Collection,collection,I,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-555,Remote Services with Stolen Credentials,T1133,External Remote Services,persistence|initial-access,TES,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-560,Use of Known Domain Credentials,T1078,Valid Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-561,Windows Admin Shares with Stolen Credentials,T1021.002,SMB/Windows Admin Shares,lateral-movement,SE,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-600,Credential Stuffing,T1110.004,Credential Stuffing,credential-access,S,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-644,Use of Captured Hashes (Pass The Hash),T1550.002,Pass the Hash,lateral-movement,SE,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-645,Use of Captured Tickets (Pass The Ticket),T1550.003,Pass the Ticket,lateral-movement,SE,mapped
+T6,H11,TRUST,STRICT,CWE-522,CAPEC-652,Use of Known Kerberos Credentials,T1558,Steal or Forge Kerberos Tickets,credential-access,SI,mapped
+T6,H11,TRUST,ALT:direct,CWE-522,,,T1003,OS Credential Dumping,credential-access,SI,mapped
+T6,H11,TRUST,ALT:direct,CWE-522,,,T1078.002,Domain Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T7,H13,TRUST,ALT:direct,CWE-250,,,T1078.002,Domain Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T7,H13,TRUST,ALT:direct,CWE-250,,,T1021.002,SMB/Windows Admin Shares,lateral-movement,SE,mapped
+T7,H13,TRUST,STRICT,CWE-250,,,,,,,UNMAPPED: CAPEC entries found but none carries an ATT&CK cross-reference
+T8,H13,TRUST,ALT:direct,CWE-250,,,T1078.002,Domain Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T8,H13,TRUST,ALT:direct,CWE-250,,,T1021.002,SMB/Windows Admin Shares,lateral-movement,SE,mapped
+T8,H13,TRUST,STRICT,CWE-250,,,,,,,UNMAPPED: CAPEC entries found but none carries an ATT&CK cross-reference
+T9,H17,TRUST,STRICT,CWE-798,CAPEC-191,Read Sensitive Constants Within an Executable,T1552.001,Credentials In Files,credential-access,I,mapped
+T9,H17,TRUST,STRICT,CWE-798,CAPEC-70,Try Common or Default Usernames and Passwords,T1078.001,Default Accounts,stealth|persistence|privilege-escalation|initial-access,S,mapped
+T9,H17,TRUST,ALT:direct,CWE-798,,,T1552.001,Credentials In Files,credential-access,I,mapped

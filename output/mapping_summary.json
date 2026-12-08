@@ -1,0 +1,429 @@
+{
+ "versions": {
+  "attack": "20.1",
+  "capec": "3.9",
+  "kev_catalog": "2026.11.17",
+  "files": {
+   "enterprise-attack-20.1.json": {
+    "commit": "a8db2f52eb933c9c99060c123e088b3326d3a607",
+    "sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5"
+   },
+   "known_exploited_vulnerabilities.json": {
+    "commit": "2b7b13557a4f585212ef3c4725cd2d8f7281d61a",
+    "sha256": "11ee3c54a8c3f112047bb0088763acd8d2d3513259a8d08b89a327e8a2ce7dee"
+   },
+   "stix-capec.json": {
+    "commit": "e79c7c53d13c08cc21ba3ad77d4f8f49bf64ff07",
+    "sha256": "ee6244f48259c1963d0507535e1843d67ba08fe58b4dfe351c1b74f9e376fa69"
+   }
+  },
+  "cve_records": "CVE List V5, commit 7fb56d0f3ab370b54e627014b537f5fef7ac4588"
+ },
+ "cves": 22,
+ "strict_mapped": 4,
+ "strict_pct": 18.2,
+ "any_mapped": 22,
+ "any_pct": 100.0,
+ "with_cwe": 17,
+ "with_capec": 11,
+ "unmapped_strict": {
+  "CVE-2011-2523": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+  "CVE-2012-2122": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+  "CVE-2016-5195": "CAPEC entries found but none carries an ATT&CK cross-reference",
+  "CVE-2017-0144": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+  "CVE-2017-5638": "CWE-755 has no CAPEC entry in the pinned CAPEC data",
+  "CVE-2018-15473": "CAPEC entries found but none carries an ATT&CK cross-reference",
+  "CVE-2018-7600": "CWE-20 skipped: generic class-level weakness (51 CAPEC entries)",
+  "CVE-2019-0708": "CWE-416 has no CAPEC entry in the pinned CAPEC data",
+  "CVE-2019-11510": "CAPEC entries found but none carries an ATT&CK cross-reference",
+  "CVE-2020-1472": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+  "CVE-2021-26855": "CAPEC entries found but none carries an ATT&CK cross-reference",
+  "CVE-2021-3156": "CWE-193 has no CAPEC entry in the pinned CAPEC data",
+  "CVE-2021-34527": "NO_CWE: the CVE record carries no CWE, so the first hop is empty",
+  "CVE-2021-4034": "CWE-787 has no CAPEC entry in the pinned CAPEC data",
+  "CVE-2021-41773": "CAPEC entries found but none carries an ATT&CK cross-reference",
+  "CVE-2021-43798": "CAPEC entries found but none carries an ATT&CK cross-reference",
+  "CVE-2022-0847": "CAPEC entries found but none carries an ATT&CK cross-reference",
+  "CVE-2022-26134": "CWE-917 has no CAPEC entry in the pinned CAPEC data"
+ },
+ "kev_listed": 19,
+ "vector_source": {
+  "imputed-from-description": 2,
+  "ADP": 14,
+  "CNA": 6
+ },
+ "overrides": {
+  "CVE-2011-2523": [
+   "no CVSS v3 in the CVE record: vector imputed from the description (flagged)"
+  ],
+  "CVE-2012-2122": [
+   "no CVSS v3 in the CVE record: vector imputed from the description (flagged)"
+  ],
+  "CVE-2019-11510": [
+   "only CVSS 3.0 available (CNA:mitre)",
+   "text states 'unauthenticated': PR L -> N",
+   "vector impact C:H/I:H: modelled as code execution / credential theft giving service-account access"
+  ],
+  "CVE-2020-1472": [
+   "vector says AV:L but the vulnerable service listens on port 445: treated as network-reachable",
+   "text states 'unauthenticated': PR L -> N",
+   "vector impact is C:H/I:N/A:N but text states privilege escalation: consequence = remote_privesc"
+  ],
+  "CVE-2021-41773": [
+   "vector impact is C:H/I:N/A:N but CVE/KEV text confirms code execution: consequence = rce"
+  ]
+ },
+ "non_cve": {
+  "MC1": {
+   "cwe": "CWE-798",
+   "capec": [
+    "CAPEC-191",
+    "CAPEC-70"
+   ],
+   "strict_techniques": [
+    "T1078.001",
+    "T1552.001"
+   ],
+   "direct_techniques": [
+    "T1078.001"
+   ]
+  },
+  "MC2": {
+   "cwe": "CWE-307",
+   "capec": [
+    "CAPEC-49",
+    "CAPEC-560",
+    "CAPEC-565",
+    "CAPEC-600",
+    "CAPEC-652"
+   ],
+   "strict_techniques": [
+    "T1078",
+    "T1110.001",
+    "T1110.003",
+    "T1110.004",
+    "T1558"
+   ],
+   "direct_techniques": [
+    "T1110.001"
+   ]
+  },
+  "T1": {
+   "cwe": "CWE-522",
+   "capec": [
+    "CAPEC-474",
+    "CAPEC-509",
+    "CAPEC-551",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-560",
+    "CAPEC-561",
+    "CAPEC-600",
+    "CAPEC-644",
+    "CAPEC-645",
+    "CAPEC-652"
+   ],
+   "strict_techniques": [
+    "T1021",
+    "T1021.002",
+    "T1078",
+    "T1110.004",
+    "T1114.002",
+    "T1133",
+    "T1543",
+    "T1550.002",
+    "T1550.003",
+    "T1552.004",
+    "T1558",
+    "T1558.003"
+   ],
+   "direct_techniques": [
+    "T1552.004",
+    "T1021.004"
+   ]
+  },
+  "T2": {
+   "cwe": "CWE-522",
+   "capec": [
+    "CAPEC-474",
+    "CAPEC-509",
+    "CAPEC-551",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-560",
+    "CAPEC-561",
+    "CAPEC-600",
+    "CAPEC-644",
+    "CAPEC-645",
+    "CAPEC-652"
+   ],
+   "strict_techniques": [
+    "T1021",
+    "T1021.002",
+    "T1078",
+    "T1110.004",
+    "T1114.002",
+    "T1133",
+    "T1543",
+    "T1550.002",
+    "T1550.003",
+    "T1552.004",
+    "T1558",
+    "T1558.003"
+   ],
+   "direct_techniques": [
+    "T1552.004",
+    "T1021.004"
+   ]
+  },
+  "T3": {
+   "cwe": "CWE-522",
+   "capec": [
+    "CAPEC-474",
+    "CAPEC-509",
+    "CAPEC-551",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-560",
+    "CAPEC-561",
+    "CAPEC-600",
+    "CAPEC-644",
+    "CAPEC-645",
+    "CAPEC-652"
+   ],
+   "strict_techniques": [
+    "T1021",
+    "T1021.002",
+    "T1078",
+    "T1110.004",
+    "T1114.002",
+    "T1133",
+    "T1543",
+    "T1550.002",
+    "T1550.003",
+    "T1552.004",
+    "T1558",
+    "T1558.003"
+   ],
+   "direct_techniques": [
+    "T1552.001",
+    "T1078"
+   ]
+  },
+  "T4": {
+   "cwe": "CWE-522",
+   "capec": [
+    "CAPEC-474",
+    "CAPEC-509",
+    "CAPEC-551",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-560",
+    "CAPEC-561",
+    "CAPEC-600",
+    "CAPEC-644",
+    "CAPEC-645",
+    "CAPEC-652"
+   ],
+   "strict_techniques": [
+    "T1021",
+    "T1021.002",
+    "T1078",
+    "T1110.004",
+    "T1114.002",
+    "T1133",
+    "T1543",
+    "T1550.002",
+    "T1550.003",
+    "T1552.004",
+    "T1558",
+    "T1558.003"
+   ],
+   "direct_techniques": [
+    "T1552.004",
+    "T1021.004"
+   ]
+  },
+  "T5": {
+   "cwe": "CWE-522",
+   "capec": [
+    "CAPEC-474",
+    "CAPEC-509",
+    "CAPEC-551",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-560",
+    "CAPEC-561",
+    "CAPEC-600",
+    "CAPEC-644",
+    "CAPEC-645",
+    "CAPEC-652"
+   ],
+   "strict_techniques": [
+    "T1021",
+    "T1021.002",
+    "T1078",
+    "T1110.004",
+    "T1114.002",
+    "T1133",
+    "T1543",
+    "T1550.002",
+    "T1550.003",
+    "T1552.004",
+    "T1558",
+    "T1558.003"
+   ],
+   "direct_techniques": [
+    "T1528"
+   ]
+  },
+  "T6": {
+   "cwe": "CWE-522",
+   "capec": [
+    "CAPEC-474",
+    "CAPEC-509",
+    "CAPEC-551",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-555",
+    "CAPEC-560",
+    "CAPEC-561",
+    "CAPEC-600",
+    "CAPEC-644",
+    "CAPEC-645",
+    "CAPEC-652"
+   ],
+   "strict_techniques": [
+    "T1021",
+    "T1021.002",
+    "T1078",
+    "T1110.004",
+    "T1114.002",
+    "T1133",
+    "T1543",
+    "T1550.002",
+    "T1550.003",
+    "T1552.004",
+    "T1558",
+    "T1558.003"
+   ],
+   "direct_techniques": [
+    "T1003",
+    "T1078.002"
+   ]
+  },
+  "T7": {
+   "cwe": "CWE-250",
+   "capec": [],
+   "strict_techniques": [],
+   "direct_techniques": [
+    "T1078.002",
+    "T1021.002"
+   ]
+  },
+  "T8": {
+   "cwe": "CWE-250",
+   "capec": [],
+   "strict_techniques": [],
+   "direct_techniques": [
+    "T1078.002",
+    "T1021.002"
+   ]
+  },
+  "T9": {
+   "cwe": "CWE-798",
+   "capec": [
+    "CAPEC-191",
+    "CAPEC-70"
+   ],
+   "strict_techniques": [
+    "T1078.001",
+    "T1552.001"
+   ],
+   "direct_techniques": [
+    "T1552.001"
+   ]
+  }
+ },
+ "heatmap": {
+  "dmz": {
+   "initial-access": 5
+  },
+  "corp-lan": {
+   "lateral-movement": 3,
+   "privilege-escalation": 4,
+   "stealth": 2,
+   "persistence": 2,
+   "initial-access": 2,
+   "credential-access": 1
+  },
+  "server-lan": {
+   "lateral-movement": 8,
+   "privilege-escalation": 4,
+   "initial-access": 4,
+   "credential-access": 3,
+   "stealth": 3,
+   "persistence": 3
+  },
+  "db-zone": {
+   "lateral-movement": 1,
+   "privilege-escalation": 2
+  },
+  "dev-lan": {
+   "lateral-movement": 2,
+   "privilege-escalation": 1,
+   "credential-access": 1
+  },
+  "mgmt": {
+   "reconnaissance": 1,
+   "credential-access": 4,
+   "lateral-movement": 2
+  }
+ },
+ "heatmap_strict": {
+  "dmz": {},
+  "corp-lan": {
+   "credential-access": 5,
+   "stealth": 2,
+   "persistence": 4,
+   "privilege-escalation": 3,
+   "initial-access": 3,
+   "lateral-movement": 4,
+   "collection": 1
+  },
+  "server-lan": {
+   "stealth": 9,
+   "impact": 1,
+   "credential-access": 9,
+   "persistence": 7,
+   "privilege-escalation": 5,
+   "lateral-movement": 8,
+   "collection": 2,
+   "initial-access": 5
+  },
+  "db-zone": {},
+  "dev-lan": {
+   "stealth": 4,
+   "credential-access": 4,
+   "persistence": 3,
+   "privilege-escalation": 2,
+   "lateral-movement": 4,
+   "collection": 1,
+   "initial-access": 2
+  },
+  "mgmt": {
+   "credential-access": 12,
+   "stealth": 3,
+   "persistence": 7,
+   "privilege-escalation": 5,
+   "initial-access": 5,
+   "lateral-movement": 8,
+   "collection": 2
+  }
+ }
+}
